@@ -71,5 +71,15 @@ Never use LGBTQ+, BL, GL, Yaoi, Yuri, Shounen-ai, Shoujo-ai, gay, lesbian, or sa
 | 00018 Somebody Has to Drive | Drama, Mystery | Revenge, Female Protagonist, Strong Female Lead |
 | 00019 You Can Have My Past | Fantasy, Romance | Regression, Revenge, Female Protagonist, Vampire |
 | 00020 Everything I Forgot | Drama, Romance, Mystery | Amnesia, Revenge, Female Protagonist, Strong Female Lead |
+| 00021 Model Room | Drama | Revenge, Male Protagonist |
+| 00022 The Girl on the Poster | Drama, Romance | Female Protagonist, Strong Female Lead |
+| 00023 Still Recording | Fantasy, Thriller | Female Protagonist, Strong Female Lead, Tragedy |
+| 00024 Signed Without Reading | Drama | Divorce, Female Protagonist, CEO |
+| 00025 I Went In First | Thriller, Drama | Female Protagonist |
+| 00026 Someone Else's Name | Drama | Female Protagonist |
+| 00027 I Chose the Night | Fantasy, Romance | Vampire, Female Protagonist, Slow Burn |
+| 00028 She Won't Come Back | Thriller, Fantasy | Female Protagonist, Divorce |
+| 00029 Closest Unit | Drama, Thriller | Female Protagonist |
+| 00030 Everyone Thought I'd Run | Thriller, Mystery, Romance | Female Protagonist |
 
 On the library, tags used by three or more stories show first. The rest sit behind **Choose a tag**.
