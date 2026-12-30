@@ -247,7 +247,8 @@ def build() -> None:
     chips.append('<button class="chip" type="button" data-filter="genre" data-value="All" aria-pressed="true">All</button>')
     blocked = {"lgbtq+", "lgbtq", "gay", "same-sex", "same sex"}
     for g in genres:
-        if g.strip().lower() in blocked:
+        glow = g.strip().lower()
+        if glow in blocked or any(bad in glow for bad in ("lgbtq", "yaoi", "yuri", "lesbian", "same-sex", "shounen-ai", "shoujo-ai")) or glow in {"bl", "gl", "gay"}:
             raise SystemExit(f"Blocked genre on the site: {g}")
         chips.append(f'<button class="chip" type="button" data-filter="genre" data-value="{html.escape(g)}" aria-pressed="false">{html.escape(g)}</button>')
     chips.append("</div></div>")
@@ -256,11 +257,23 @@ def build() -> None:
     for r in ratings:
         chips.append(f'<button class="chip" type="button" data-filter="rating" data-value="{html.escape(r)}" aria-pressed="false">{html.escape(r)}</button>')
     chips.append("</div></div>")
-    chips.append('<details class="filter-block tag-block"><summary>Choose a tag</summary><div class="chip-row">')
+    tag_counts = {}
+    for s in stories:
+        for t in s["tags"]:
+            tag_counts[t] = tag_counts.get(t, 0) + 1
+    popular = [t for t in tags if tag_counts.get(t, 0) >= 3]
+    extra = [t for t in tags if t not in popular]
+    chips.append('<div class="filter-block"><h2>Popular tags</h2><div class="chip-row">')
     chips.append('<button class="chip" type="button" data-filter="tag" data-value="All" aria-pressed="true">All</button>')
-    for t in tags:
-        if t.strip().lower() in blocked or "same-sex" in t.lower() or "lgbtq" in t.lower():
+    for t in popular + extra:
+        low = t.strip().lower()
+        if low in blocked or any(bad in low for bad in ("same-sex", "lgbtq", "yaoi", "yuri", "lesbian", "shounen-ai", "shoujo-ai")) or low in {"bl", "gl", "gay"}:
             raise SystemExit(f"Blocked tag on the site: {t}")
+    for t in popular:
+        chips.append(f'<button class="chip" type="button" data-filter="tag" data-value="{html.escape(t)}" aria-pressed="false">{html.escape(t)}</button>')
+    chips.append("</div></div>")
+    chips.append('<details class="filter-block tag-block"><summary>Choose a tag</summary><div class="chip-row">')
+    for t in extra:
         chips.append(f'<button class="chip" type="button" data-filter="tag" data-value="{html.escape(t)}" aria-pressed="false">{html.escape(t)}</button>')
     chips.append("</div></details>")
 
