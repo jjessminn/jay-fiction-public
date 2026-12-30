@@ -16,8 +16,13 @@
         if (font >= 0 && font < steps.length) {
           document.documentElement.style.setProperty("--read-size", steps[font] + "rem");
         }
-        if (localStorage.getItem("jay-age-ok") !== "yes") {
+        var age = localStorage.getItem("jay-age-21");
+        if (age !== "yes" && age !== "no") {
           document.documentElement.classList.add("age-pending");
+        }
+        var pageRating = "18+";
+        if (age === "no" && pageRating && parseInt(pageRating, 10) > 16) {
+          window.location.replace("../../index.html");
         }
       } catch (e) {
         document.documentElement.classList.add("age-pending");
@@ -25,22 +30,16 @@
     })();
   </script>
 </head>
-<body class="">
+<body class="" data-library-href="../../index.html" data-story-rating="18+">
   <div class="age-gate" data-age-gate hidden>
     <div class="age-card">
       <p class="age-kicker">J.A.Y.</p>
-      <h1>A quick note before you read</h1>
-      <p>This site has mature stories meant for adult readers. Some stories carry higher ratings.</p>
+      <h1>Are you 21 or older?</h1>
+      <p>Some stories are for readers 21 and over.</p>
       <div class="age-actions">
-        <button class="btn btn-primary" type="button" data-age-yes>I'm 18 or older</button>
-        <button class="btn" type="button" data-age-leave>Leave</button>
+        <button class="btn btn-primary" type="button" data-age-yes>Yes, I'm 21 or older</button>
+        <button class="btn" type="button" data-age-no>No, I'm under 21</button>
       </div>
-    </div>
-  </div>
-  <div class="age-leave" data-age-leave-screen hidden>
-    <div class="age-card">
-      <h1>Come back when you're ready</h1>
-      <p>This library is for adult readers. You can close this tab.</p>
     </div>
   </div>
   <header class="site-header">
@@ -64,7 +63,7 @@
         <h1>He Chose My Brother</h1>
         <p>by J.A.Y.</p>
         <p class="rating-line">Rating: 18+</p>
-        <div class="meta"><span class="badge">Drama</span><span class="badge">Romance</span><span class="badge">Betrayal</span><span class="badge">Domestic Violence</span><span class="badge">Cheating</span></div>
+        <div class="meta"><span class="badge">Drama</span><span class="badge">Betrayal</span><span class="badge">Domestic Violence</span><span class="badge">Cheating</span></div>
         <p class="content-notes">Content notes: assault, cheating, domestic violence, same-sex relationship, mature themes</p>
         <p>Six years into his marriage, architect Lucas Hale finally gets what he has begged for. Then someone pounds on the front door.</p>
         <p><a class="btn btn-primary" href="01/index.html">Start reading</a></p>
@@ -79,7 +78,7 @@
   <footer class="site-footer">
     <div class="wrap">
       <p>J.A.Y.</p>
-      <p>Some stories carry higher ratings and mature themes.</p>
+      <p>Some stories are for readers 21 and over.</p>
       <p>All rights reserved.</p>
     </div>
   </footer>

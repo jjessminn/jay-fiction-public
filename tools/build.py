@@ -137,8 +137,9 @@ def parse_story(path: Path) -> dict:
     return {"title": title, "chapters": chapters}
 
 
-def page_shell(title: str, body: str, depth: int, reader: bool = False) -> str:
+def page_shell(title: str, body: str, depth: int, reader: bool = False, rating: str | None = None) -> str:
     prefix = "../" * depth
+    rating_attr = f' data-story-rating="{html.escape(rating)}"' if rating else ""
     theme_btn = '<button class="icon-btn" type="button" data-theme-toggle>Dark mode</button>'
     extra = ""
     body_class = "reader" if reader else ""
@@ -165,8 +166,13 @@ def page_shell(title: str, body: str, depth: int, reader: bool = False) -> str:
         if (font >= 0 && font < steps.length) {{
           document.documentElement.style.setProperty("--read-size", steps[font] + "rem");
         }}
-        if (localStorage.getItem("jay-age-ok") !== "yes") {{
+        var age = localStorage.getItem("jay-age-21");
+        if (age !== "yes" && age !== "no") {{
           document.documentElement.classList.add("age-pending");
+        }}
+        var pageRating = {json.dumps(rating) if rating else "null"};
+        if (age === "no" && pageRating && parseInt(pageRating, 10) > 16) {{
+          window.location.replace("{prefix}index.html");
         }}
       }} catch (e) {{
         document.documentElement.classList.add("age-pending");
@@ -174,22 +180,16 @@ def page_shell(title: str, body: str, depth: int, reader: bool = False) -> str:
     }})();
   </script>
 </head>
-<body class="{body_class}">
+<body class="{body_class}" data-library-href="{prefix}index.html"{rating_attr}>
   <div class="age-gate" data-age-gate hidden>
     <div class="age-card">
       <p class="age-kicker">J.A.Y.</p>
-      <h1>A quick note before you read</h1>
-      <p>This site has mature stories meant for adult readers. Some stories carry higher ratings.</p>
+      <h1>Are you 21 or older?</h1>
+      <p>Some stories are for readers 21 and over.</p>
       <div class="age-actions">
-        <button class="btn btn-primary" type="button" data-age-yes>I'm 18 or older</button>
-        <button class="btn" type="button" data-age-leave>Leave</button>
+        <button class="btn btn-primary" type="button" data-age-yes>Yes, I'm 21 or older</button>
+        <button class="btn" type="button" data-age-no>No, I'm under 21</button>
       </div>
-    </div>
-  </div>
-  <div class="age-leave" data-age-leave-screen hidden>
-    <div class="age-card">
-      <h1>Come back when you're ready</h1>
-      <p>This library is for adult readers. You can close this tab.</p>
     </div>
   </div>
   <header class="{'reader-toolbar' if reader else 'site-header'}">
@@ -208,7 +208,7 @@ def page_shell(title: str, body: str, depth: int, reader: bool = False) -> str:
   <footer class="site-footer">
     <div class="wrap">
       <p>J.A.Y.</p>
-      <p>Some stories carry higher ratings and mature themes.</p>
+      <p>Some stories are for readers 21 and over.</p>
       <p>All rights reserved.</p>
     </div>
   </footer>
@@ -281,7 +281,7 @@ def build() -> None:
     <section class="hero">
       <h1>Pick a story</h1>
       <p>Tap a cover to open the chapter list. Use the buttons below to find a story by genre, rating, or tag.</p>
-      <p>Some stories carry higher ratings and mature themes. Check the rating on each cover.</p>
+      <p>Some stories are for readers 21 and over. Check the rating on each cover.</p>
     </section>
     <section class="filters" aria-label="Story filters">
       {''.join(chips)}
@@ -338,7 +338,7 @@ def build() -> None:
   </main>
 """
         (story_dir / "index.html").write_text(
-            page_shell(f'{s["title"]} · J.A.Y.', story_body, 2), encoding="utf-8"
+            page_shell(f'{s["title"]} · J.A.Y.', story_body, 2, rating=s["rating"]), encoding="utf-8"
         )
 
         for i, ch in enumerate(s["chapters"]):
@@ -377,7 +377,7 @@ def build() -> None:
   </main>
 """
             (ch_dir / "index.html").write_text(
-                page_shell(f'{s["title"]} · Chapter {ch["num"]}', chapter_body, 3, reader=True),
+                page_shell(f'{s["title"]} · Chapter {ch["num"]}', chapter_body, 3, reader=True, rating=s["rating"]),
                 encoding="utf-8",
             )
 

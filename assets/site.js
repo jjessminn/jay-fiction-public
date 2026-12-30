@@ -1,42 +1,69 @@
 (function () {
   const THEME_KEY = "jay-theme";
   const FONT_KEY = "jay-font";
-  const AGE_KEY = "jay-age-ok";
+  const AGE_KEY = "jay-age-21";
   const FONT_STEPS = [1, 1.15, 1.3, 1.5, 1.75];
 
-  function ageAllowed() {
+  function ageAnswer() {
     try {
-      return localStorage.getItem(AGE_KEY) === "yes";
+      const value = localStorage.getItem(AGE_KEY);
+      return value === "yes" || value === "no" ? value : "";
     } catch (e) {
-      return false;
+      return "";
     }
+  }
+
+  function ratingNumber(rating) {
+    const n = parseInt(String(rating || "").replace("+", ""), 10);
+    return Number.isFinite(n) ? n : 99;
+  }
+
+  function blockedForUnder21(rating) {
+    return ratingNumber(rating) > 16;
+  }
+
+  function libraryHref() {
+    return document.body.getAttribute("data-library-href") || "index.html";
+  }
+
+  function redirectHiddenStory() {
+    if (ageAnswer() !== "no") return false;
+    const rating = document.body.getAttribute("data-story-rating");
+    if (rating && blockedForUnder21(rating)) {
+      window.location.replace(libraryHref());
+      return true;
+    }
+    return false;
   }
 
   function showAgeGate() {
     const gate = document.querySelector("[data-age-gate]");
-    const leaveScreen = document.querySelector("[data-age-leave-screen]");
     if (!gate) return;
-    if (ageAllowed()) {
+    const answer = ageAnswer();
+    if (answer) {
       document.documentElement.classList.remove("age-pending");
       gate.hidden = true;
-      if (leaveScreen) leaveScreen.hidden = true;
+      redirectHiddenStory();
       return;
     }
     document.documentElement.classList.add("age-pending");
     gate.hidden = false;
     const yes = gate.querySelector("[data-age-yes]");
-    const leave = gate.querySelector("[data-age-leave]");
+    const no = gate.querySelector("[data-age-no]");
     if (yes) {
       yes.addEventListener("click", function () {
         try { localStorage.setItem(AGE_KEY, "yes"); } catch (e) {}
         document.documentElement.classList.remove("age-pending");
         gate.hidden = true;
+        window.location.reload();
       });
     }
-    if (leave) {
-      leave.addEventListener("click", function () {
+    if (no) {
+      no.addEventListener("click", function () {
+        try { localStorage.setItem(AGE_KEY, "no"); } catch (e) {}
+        document.documentElement.classList.remove("age-pending");
         gate.hidden = true;
-        if (leaveScreen) leaveScreen.hidden = false;
+        if (!redirectHiddenStory()) window.location.reload();
       });
     }
   }
@@ -93,10 +120,41 @@
   const grid = document.querySelector("[data-library-grid]");
   if (!grid) return;
 
-  const cards = Array.from(grid.querySelectorAll("[data-story-card]"));
+  let cards = Array.from(grid.querySelectorAll("[data-story-card]"));
   const countEl = document.querySelector("[data-result-count]");
   const emptyEl = document.querySelector("[data-empty]");
   const state = { genre: "All", rating: "All", tag: "All" };
+
+  function applyAgeVisibility() {
+    if (ageAnswer() !== "no") return;
+    cards.forEach(function (card) {
+      if (blockedForUnder21(card.getAttribute("data-rating"))) card.remove();
+    });
+    cards = Array.from(grid.querySelectorAll("[data-story-card]"));
+
+    const genres = new Set();
+    const tags = new Set();
+    const ratings = new Set();
+    cards.forEach(function (card) {
+      (card.getAttribute("data-genres") || "").split("|").forEach(function (g) { if (g) genres.add(g); });
+      (card.getAttribute("data-tags") || "").split("|").forEach(function (t) { if (t) tags.add(t); });
+      const rating = card.getAttribute("data-rating");
+      if (rating) ratings.add(rating);
+    });
+
+    document.querySelectorAll('[data-filter="genre"]').forEach(function (btn) {
+      const value = btn.getAttribute("data-value");
+      if (value !== "All" && !genres.has(value)) btn.hidden = true;
+    });
+    document.querySelectorAll('[data-filter="tag"]').forEach(function (btn) {
+      const value = btn.getAttribute("data-value");
+      if (value !== "All" && !tags.has(value)) btn.hidden = true;
+    });
+    document.querySelectorAll('[data-filter="rating"]').forEach(function (btn) {
+      const value = btn.getAttribute("data-value");
+      if (value !== "All" && !ratings.has(value)) btn.hidden = true;
+    });
+  }
 
   function setPressed(group, value) {
     document.querySelectorAll('[data-filter="' + group + '"]').forEach(function (btn) {
@@ -155,5 +213,6 @@
     });
   }
 
+  applyAgeVisibility();
   applyFilters();
 })();
