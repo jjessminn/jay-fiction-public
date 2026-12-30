@@ -239,7 +239,7 @@
         "assault",
         "cheating",
         "domestic violence",
-        "same-sex relationship",
+        {"text": "same-sex relationship", "highlight": true},
         "mature themes"
       ]
     },
