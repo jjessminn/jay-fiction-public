@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Half of Everything · Chapter 13</title>
+  <link rel="stylesheet" href="../../../assets/site.css">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem("jay-theme") || "light";
+        document.documentElement.setAttribute("data-theme", theme);
+        var raw = localStorage.getItem("jay-font");
+        var font = raw === null ? 1 : Number(raw);
+        var steps = [1, 1.15, 1.3, 1.5, 1.75];
+        if (font >= 0 && font < steps.length) {
+          document.documentElement.style.setProperty("--read-size", steps[font] + "rem");
+        }
+        var age = localStorage.getItem("jay-age-21");
+        if (age !== "yes" && age !== "no") {
+          document.documentElement.classList.add("age-pending");
+        }
+        var pageRating = "16+";
+        if (age === "no" && pageRating && parseInt(pageRating, 10) > 16) {
+          window.location.replace("../../../index.html");
+        }
+      } catch (e) {
+        document.documentElement.classList.add("age-pending");
+      }
+    })();
+  </script>
+</head>
+<body class="reader" data-library-href="../../../index.html" data-story-rating="16+">
+  <div class="age-gate" data-age-gate hidden>
+    <div class="age-card">
+      <p class="age-kicker">J.A.Y.</p>
+      <h1>Are you 21 or older?</h1>
+      <p>Some stories are for readers 21 and over.</p>
+      <div class="age-actions">
+        <button class="btn btn-primary" type="button" data-age-yes>Yes, I'm 21 or older</button>
+        <button class="btn" type="button" data-age-no>No, I'm under 21</button>
+      </div>
+    </div>
+  </div>
+  <header class="reader-toolbar">
+    <div class="wrap header-row">
+      <a class="brand" href="../../../index.html">
+        <strong>J.A.Y.</strong>
+        <span>Stories to read</span>
+      </a>
+      <div class="reader-tools">
+        
+        <button class="icon-btn" type="button" data-font-smaller aria-label="Smaller text">A−</button>
+        <button class="icon-btn" type="button" data-font-bigger aria-label="Bigger text">A+</button>
+        
+        <button class="icon-btn" type="button" data-theme-toggle>Dark mode</button>
+      </div>
+    </div>
+  </header>
+  
+  <main class="chapter">
+    <p><a class="btn" href="../index.html">Chapter list</a></p>
+    <h1>Chapter 13: The Image</h1>
+    <p class="pov">Megan</p><p>Bryce&#x27;s first offer arrived on Friday, three days before the examiner&#x27;s report.</p><p>Fifty million dollars. Cash, paid over five years. In exchange, I&#x27;d drop the Delaware case, accept that my shares were Class A, sign the separation agreement, and agree never to discuss the 2023 consent with anyone.</p><p>Nestor read it out at the dining table in the same voice he used for weather reports.</p><p>Noelle, cross-legged on the floor, made a sound like a kettle.</p><p>&quot;Fifty <em>million</em>,&quot; she said. &quot;Megan, that&#x27;s—I mean, that&#x27;s not nothing. That&#x27;s a hundred times five hundred thousand.&quot;</p><p>&quot;It is,&quot; I said.</p><p>Whitney didn&#x27;t say anything. She was watching me.</p><p>I was thinking about the garage. About coffee mugs and cheap champagne.</p><p><em>I&#x27;ll measure your value in money, Meg.</em></p><p>Fine. Let&#x27;s measure.</p><p>&quot;Nestor,&quot; I said. &quot;At the bottom of the IPO price range, what&#x27;s half of all the Corvid shares Bryce and I hold together?&quot;</p><p>He didn&#x27;t need to look it up. He&#x27;d been building the spreadsheet for weeks.</p><p>&quot;A little over four hundred and fifty million,&quot; he said. &quot;Before your mother&#x27;s reimbursement.&quot;</p><p>&quot;And what does he want for his fifty?&quot;</p><p>&quot;Your votes,&quot; Whitney said quietly. &quot;Your silence. And a clean story for the next IPO.&quot;</p><p>I looked at the offer letter on the table. Neatly typed. Eleven hundred dollars an hour of neatly typed.</p><p>&quot;Last month he offered me half a million and called it generous,&quot; I said. &quot;This month it&#x27;s fifty million and he thinks it&#x27;s a gift. He&#x27;s not measuring my value. He&#x27;s measuring how scared he is.&quot;</p><p>I pushed the letter back across the table.</p><p>&quot;No.&quot;</p><p>Nestor nodded once, as if I&#x27;d confirmed something he already knew, and made a note.</p><p>&quot;Any counteroffer?&quot;</p><p>&quot;Not yet,&quot; I said. &quot;I want to read the report first.&quot;</p><p class="scene-break">* * *</p><p>Felipe Arroyo&#x27;s report arrived at 9:02 a.m. on Monday.</p><p>Thirty-eight pages. No adjectives. Exhibits in the back.</p><p>Whitney printed two copies, one for her and one for me, because she knew I wouldn&#x27;t read anything important on a screen. We sat at opposite ends of her dining table with highlighters and didn&#x27;t speak for an hour.</p><p>I&#x27;d read a lot of logs in my life. Server logs at three in the morning when a bank&#x27;s transactions stopped clearing. Model logs when the false-positive rate started drifting and nobody knew why. I liked logs. Logs didn&#x27;t have opinions. They just wrote down what happened, in order, and waited for someone to care.</p><p>These logs had been waiting for me for six weeks.</p><p><em>Section 4.2: Remote management agent — local session records.</em></p><p><em>The device&#x27;s remote management agent maintains a local record of administrative sessions independent of the Company&#x27;s central management server. The following sessions were recorded during the period the device was designated &quot;IT maintenance&quot;:</em></p><p>The security update on Wednesday morning. Forty minutes, by an IT technician I didn&#x27;t know, doing exactly what the ticket said. Patches installed. Reboot. Nothing else.</p><p>Thursday: nothing.</p><p>Friday, 4:41 p.m.</p><p><em>Remote session initiated. Administrator account: nhurst-adm. Originating workstation: IT-02-WS14 (second floor). Session duration: 8 minutes 12 seconds.</em></p><p>Below it, the mail application&#x27;s own log, pulled from the same machine.</p><p><em>16:45:33 — New message created.</em> <em>16:47:02 — Message sent. Recipients: B. Lindgren; O. Reeve (Varga Partners).</em> <em>16:48:10 — Message moved to Deleted Items.</em> <em>16:48:14 — Deleted Items emptied (local).</em></p><p><em>16:49:45 — Remote session ended.</em></p><p>I read it three times.</p><p>The same thing I&#x27;d found in the recovery folder on my own, the afternoon he&#x27;d shouted at me in the conference room. But now with a name on it. A workstation. A floor. Down to the second.</p><p>At 4:47:02 that Friday, I&#x27;d been on the fourteenth floor with my hands inside a storage array and two engineers holding flashlights. The building&#x27;s badge system would show it. So would the two engineers.</p><p><em>Section 5: Company email archive.</em></p><p>Financial companies have to keep their email. Banks insist on it. Corvid sold fraud detection to forty banks, so every message anyone sent from a Corvid address was copied into a separate compliance archive that nobody in IT could edit or delete. Not even an administrator.</p><p>I&#x27;d written the requirements for that archive myself, six years ago, for an audit.</p><p>I&#x27;d forgotten.</p><p>Bryce had never known.</p><p>The examiner had searched it for messages between Bryce and Nolan in the relevant period. There were two.</p><p>The first, on the Tuesday before pricing week. I recognized Bryce&#x27;s style before I recognized the words. No greeting. Lowercase where it should be capitals. A man who&#x27;d always had someone else to proofread him.</p><p><em>Need M&#x27;s laptop Wed–Fri for the pre-IPO security update. I&#x27;ll get it back to her myself. Also need your help Friday sending one email from her account. She&#x27;s okayed it, she&#x27;s slammed.</em></p><p>The second was Nolan&#x27;s reply, twelve minutes later.</p><p><em>Sure. Just to confirm — Megan&#x27;s okay with this? Usually we&#x27;d need her to request access herself.</em></p><p>And Bryce, four minutes after that.</p><p><em>yes she&#x27;s fine. don&#x27;t bug her about it, she&#x27;s buried.</em></p><p>I put the highlighter down.</p><p>Whitney looked up from the other end of the table.</p><p>&quot;He asked,&quot; I said. &quot;Nolan. He asked if I was okay with it.&quot;</p><p>&quot;He did.&quot;</p><p>&quot;And Bryce told him not to bother me.&quot;</p><p>Whitney didn&#x27;t say anything. She just let me sit with it.</p><p>I&#x27;d spent six weeks thinking of Nolan Hurst as a villain. The man with the apologetic smile who&#x27;d carried my laptop away. And he&#x27;d been a tired IT director with two kids and a mortgage, who&#x27;d asked the right question once and believed the wrong answer.</p><p>Because the man who answered was my husband. And everyone believed my husband. I had, for ten years.</p><p>There was a footnote at the bottom of the section, in smaller type.</p><p><em>The examiner notes that the central help-desk records for the relevant period were deleted from the Company&#x27;s management system on the Monday following plaintiff&#x27;s resignation, using administrator account nhurst-adm. The examiner has been informed that counsel for Mr. Hurst has provided the special committee with a text message received by Mr. Hurst on that date. The examiner has not reviewed that message.</em></p><p>A text message.</p><p>Not an email. Not in the archive. Somewhere Bryce thought nobody would look.</p><p>&quot;Nolan&#x27;s lawyer is protecting him,&quot; Whitney said. &quot;Which means he&#x27;s not protecting Bryce. Pleading the Fifth with the committee, then quietly handing them the text that shows who told him to delete. That&#x27;s a man who wants the record to show he was following orders.&quot;</p><p class="scene-break">* * *</p><p>That night, Whitney called a family meeting.</p><p>That&#x27;s what she called it, anyway. Me, Noelle, Nestor, and Sharon Albee, who&#x27;d started showing up at Whitney&#x27;s flat on Wednesday evenings with homemade lumpia and a frank list of everything that was going wrong inside Corvid.</p><p>Sharon hadn&#x27;t quit yet. She&#x27;d told me she would the day the case ended, one way or another. &quot;I&#x27;m not leaving those engineers alone in there with him,&quot; she&#x27;d said. &quot;Someone has to sign the paperwork for their visas.&quot;</p><p>We ate at the dining table. The lemon tree tapped the window. Noelle had brought a cake from a Korean bakery on Clement Street, a soft sponge with fruit on top, because she said it was important to celebrate data.</p><p>&quot;So where are we?&quot; Sharon asked.</p><p>Whitney set down her fork.</p><p>&quot;The 2023 consent: signed from their house while Megan was in the air. The e-signature certificate proves it. Her flight proves it. Her tablet email proves it.&quot; She ticked it off on one finger. &quot;The Varga email: sent through Nolan&#x27;s admin account, from Nolan&#x27;s workstation, while Megan was on fourteen. The laptop&#x27;s own logs prove it. The headers prove it. And Bryce&#x27;s email asking Nolan to do it is in an archive he didn&#x27;t know existed.&quot; A second finger. &quot;The deleted logs: deleted by Nolan&#x27;s account after a preservation notice. Nolan&#x27;s lawyer has a text showing who asked.&quot; A third.</p><p>&quot;And the seed money?&quot;</p><p>Nestor smiled. &quot;Traced, clean, from her mother&#x27;s estate to Corvid&#x27;s ledger. With Bryce&#x27;s own spreadsheet labeling it a founder contribution.&quot;</p><p>Noelle let out a breath. &quot;So we&#x27;ve won.&quot;</p><p>&quot;Not yet,&quot; Whitney said. &quot;We&#x27;ve got the facts. Now we need him to look at them, under oath, in front of a camera.&quot; She looked at me. &quot;He&#x27;ll be deposed on Thursday. My conference room. Ten a.m.&quot;</p><p>A deposition. Bryce, under oath, answering every question Whitney asked, with a court reporter typing every word and a video camera recording his face. Not a trial. But everything he said there would follow him into one.</p><p>&quot;Can I be there?&quot; I asked.</p><p>&quot;You&#x27;re a party,&quot; Whitney said. &quot;You have the right to be in the room.&quot; She paused. &quot;You don&#x27;t have to.&quot;</p><p>I thought about the glass conference room. <em>Who&#x27;s ever going to know your name, Meg?</em></p><p>I thought about him typing to a tired man with two kids, <em>don&#x27;t bug her about it, she&#x27;s buried.</em></p><p>I thought about my laptop on our kitchen counter, charging, while I flew home from my mother&#x27;s grave.</p><p>&quot;I want to be there,&quot; I said. &quot;I want to sit across from him.&quot;</p><p>Whitney nodded slowly, as if she&#x27;d expected nothing else.</p><p>&quot;Then here&#x27;s the rule,&quot; she said. &quot;You don&#x27;t say a word. You don&#x27;t react. You don&#x27;t look away. Whatever he says about you, and he&#x27;ll say things, you sit there like a stone.&quot;</p><p>&quot;I&#x27;ve been doing that for ten years,&quot; I said.</p><p>Sharon reached over and squeezed my hand.</p><p>&quot;Yes, honey,&quot; she said gently. &quot;But this time, you&#x27;ll be doing it on purpose.&quot;</p><p class="scene-break">* * *</p><p>The bell rang at 11:25 the night before the deposition.</p><p>Whitney was asleep. Noelle had gone home. I looked through the peephole and saw the fleece vest.</p><p>The old one, the bird faded to gray. He was sober; I could tell by how still he stood. He had my reading glasses in his hand, the pair I&#x27;d left by the bathtub.</p><p>I put the chain on and opened the door three inches.</p><p>&quot;I&#x27;m not supposed to be here,&quot; Bryce said.</p><p>&quot;No.&quot;</p><p>&quot;You left these.&quot; He passed them through the gap. Our fingers didn&#x27;t touch. He didn&#x27;t let go of the doorframe. &quot;Meg, I was there. The clinic. That Thursday.&quot;</p><p>Everything in me stopped.</p><p>&quot;There wasn&#x27;t a board call. I drove to Menlo Park and parked across the lot. I watched you go in by yourself.&quot; His voice cracked down the middle. &quot;You had your hair up. You kept looking at your phone. You waited twenty-five minutes by the window before you gave them your name.&quot;</p><p>Twenty-eight. I&#x27;d counted.</p><p>&quot;I had my hand on the car door,&quot; he said. &quot;I wanted it. I want you to know I wanted it. But I&#x27;d already signed your name, and I couldn&#x27;t sit in a room and plan a baby with you, knowing that. So I drove away.&quot;</p><p>This was the worst thing he&#x27;d said to me. Worse than five hundred thousand. I could have lived with a man who didn&#x27;t want our child. This one had wanted it, looked at me through the glass, and chosen the votes.</p><p>&quot;Call it off tomorrow,&quot; he whispered. &quot;Come home. We go back to that parking lot and I walk in.&quot;</p><p>God, I wanted it. Not him, not now. I wanted the woman by the window to get what she was waiting for. I leaned my forehead against the edge of the door, close enough to smell his old detergent, and for ten whole seconds I let myself have it: a kid with his cowlick, drawing on our whiteboard.</p><p>Then I let it go.</p><p>&quot;She waited long enough,&quot; I said.</p><p>I closed the door. I turned the bolt. I slid down it with the glasses in my lap and cried with my sleeve in my mouth so Whitney wouldn&#x27;t hear, and on the other side I listened to him not leave, for a long while, and then leave.</p><p>At midnight I texted Nestor, one line. <em>Bryce came to the door. I didn&#x27;t discuss the case.</em></p><p>It was true. We hadn&#x27;t.</p>
+    <nav class="chapter-nav" aria-label="Chapter navigation">
+      <a class="nav-link" href="../12/index.html">Previous chapter</a>
+      <a class="nav-link" href="../14/index.html">Next chapter</a>
+    </nav>
+    <p><a class="btn" href="../../index.html">Back to library</a></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>J.A.Y.</p>
+      <p>Some stories are for readers 21 and over.</p>
+      <p>All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="../../../assets/site.js"></script>
+</body>
+</html>

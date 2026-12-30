@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Half of Everything · Chapter 3</title>
+  <link rel="stylesheet" href="../../../assets/site.css">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem("jay-theme") || "light";
+        document.documentElement.setAttribute("data-theme", theme);
+        var raw = localStorage.getItem("jay-font");
+        var font = raw === null ? 1 : Number(raw);
+        var steps = [1, 1.15, 1.3, 1.5, 1.75];
+        if (font >= 0 && font < steps.length) {
+          document.documentElement.style.setProperty("--read-size", steps[font] + "rem");
+        }
+        var age = localStorage.getItem("jay-age-21");
+        if (age !== "yes" && age !== "no") {
+          document.documentElement.classList.add("age-pending");
+        }
+        var pageRating = "16+";
+        if (age === "no" && pageRating && parseInt(pageRating, 10) > 16) {
+          window.location.replace("../../../index.html");
+        }
+      } catch (e) {
+        document.documentElement.classList.add("age-pending");
+      }
+    })();
+  </script>
+</head>
+<body class="reader" data-library-href="../../../index.html" data-story-rating="16+">
+  <div class="age-gate" data-age-gate hidden>
+    <div class="age-card">
+      <p class="age-kicker">J.A.Y.</p>
+      <h1>Are you 21 or older?</h1>
+      <p>Some stories are for readers 21 and over.</p>
+      <div class="age-actions">
+        <button class="btn btn-primary" type="button" data-age-yes>Yes, I'm 21 or older</button>
+        <button class="btn" type="button" data-age-no>No, I'm under 21</button>
+      </div>
+    </div>
+  </div>
+  <header class="reader-toolbar">
+    <div class="wrap header-row">
+      <a class="brand" href="../../../index.html">
+        <strong>J.A.Y.</strong>
+        <span>Stories to read</span>
+      </a>
+      <div class="reader-tools">
+        
+        <button class="icon-btn" type="button" data-font-smaller aria-label="Smaller text">A−</button>
+        <button class="icon-btn" type="button" data-font-bigger aria-label="Bigger text">A+</button>
+        
+        <button class="icon-btn" type="button" data-theme-toggle>Dark mode</button>
+      </div>
+    </div>
+  </header>
+  
+  <main class="chapter">
+    <p><a class="btn" href="../index.html">Chapter list</a></p>
+    <h1>Chapter 3: Authorization</h1>
+    <p class="pov">Megan</p><p>I didn&#x27;t plan to walk into that meeting.</p><p>I planned to sit at my desk, pull nine years of bank statements, and let Whitney do her job.</p><p>Then Noelle came back from the kitchen holding two coffees and wearing the expression she saved for production outages.</p><p>&quot;Taylor&#x27;s slides,&quot; she said. &quot;Lena from IR just texted me. Slide nine is your architecture diagram. She&#x27;s labeled it &#x27;our approach.&#x27;&quot;</p><p>I put down my pen.</p><p>&quot;And?&quot;</p><p>&quot;And Varga&#x27;s analysts are asking her about latency under load. She told them it was &#x27;super fast.&#x27;&quot;</p><p>I stood up.</p><p>Through the glass walls of the big conference room, Elias&#x27;s team looked like men waiting for a flight that kept getting delayed.</p><p>Two analysts. Their general counsel, a gray-haired woman named Ottoline Reeve who had grilled me about data retention for three hours in October. Elias at the far end, chair pushed back, one ankle on his knee.</p><p>I heard him before I opened the door.</p><p>&quot;Bryce, we agreed to this price range because of Megan&#x27;s technology and Megan&#x27;s team.&quot; His voice was level. It was worse than shouting. &quot;Changing the person who answers for it three days before pricing is not a small thing.&quot;</p><p>Taylor turned to Bryce. Her eyes were very wide.</p><p>Bryce already had a sheet of paper in his hand. He&#x27;d come prepared.</p><p>&quot;I understand the concern,&quot; he said. &quot;Which is why Megan authorized this herself.&quot; He slid the page down the glass table. &quot;Taylor leads the relationship. Megan stays on as technical support behind the scenes. It&#x27;s all in writing.&quot;</p><p>Then he looked up, as if he&#x27;d only just noticed me in the doorway. He waved me in like a host.</p><p>&quot;And here she is. Elias, she can confirm it herself.&quot;</p><p>He gave me a look I knew very well. Eyebrows slightly up, mouth soft. The look he used in negotiations when he needed me to back his number without blinking.</p><p>We&#x27;d been a good team, once.</p><p>I walked to the table and picked up the page.</p><p>It was a printout of an email. From my work address, to Bryce and Elias&#x27;s general counsel, sent Friday at 4:47 p.m.</p><p><em>Following our discussion, I&#x27;m comfortable with Taylor Briggs leading the Varga relationship through pricing. I&#x27;ll provide technical support as needed. — M.</em></p><p>My address. My signature block, with the little line about our SOC 2 certification at the bottom. My habit of signing off with just the initial.</p><p>I had never written it.</p><p>On Friday at 4:47 p.m., I&#x27;d been in the server room with two engineers and a failing storage array. My laptop had been at my desk.</p><p>No.</p><p>My laptop hadn&#x27;t been at my desk at all.</p><p>Last Wednesday, IT had collected it for a &quot;pre-IPO security update.&quot; Nolan Hurst, our IT director, had apologized and said it would take two days. I&#x27;d worked off a loaner.</p><p>On Friday evening, Bryce had brought my laptop back to my office himself. I&#x27;d thought it was sweet. A small kindness in a bad month.</p><p class="scene-break">* * *</p><p>Bryce had come around the table while I read. He stood close, close enough that his cologne caught in my throat. A new one. Not the one I&#x27;d bought him.</p><p>His voice dropped to a murmur only I could hear.</p><p>&quot;I know you&#x27;re angry. I know. But we&#x27;re three days out. Just say yes, and in the divorce I&#x27;ll give you more options. Real options. I promise.&quot;</p><p>He sounded sincere. He always did. That was the trick of him; he believed himself every single time.</p><p>He nodded at me, small, encouraging.</p><p>I let my mouth curve. A small, cool smile.</p><p>Across the table, Taylor watched us. Her fingers had gone white around her pen.</p><p>I put the page face down on the glass.</p><p>&quot;Mr. Varga,&quot; I said. My voice carried easily in the quiet room. &quot;I did not write this email, and I have not authorized anyone to represent my technology to your fund.&quot;</p><p>Nobody moved.</p><p>&quot;This was sent from my account while my laptop was in our CEO&#x27;s possession. I&#x27;d like that noted.&quot;</p><p>Ottoline wrote something on her legal pad. She underlined it twice.</p><p>Elias didn&#x27;t look surprised. That was the strange part. He looked like a man who&#x27;d been watching a card trick and had finally seen the card go up the sleeve.</p><p>He uncrossed his legs and sat forward, elbows on the table. For a long moment, he just looked at me. Not at Bryce. At me.</p><p>I looked back. My heart was going so hard I could feel it in my fingertips. I didn&#x27;t let any of it reach my face.</p><p>Whatever he was looking for, he seemed to find it.</p><p>He turned to his counsel. &quot;Ottoline.&quot;</p><p>She was already closing her binder.</p><p>&quot;Bryce,&quot; Elias said. He stood. He wasn&#x27;t loud. He didn&#x27;t need to be. &quot;You put a document in front of my counsel, during a registered offering, that your co-founder says she never wrote. I can&#x27;t confirm an order on top of that.&quot;</p><p>Bryce&#x27;s smile held. All the color left his face behind it.</p><p>&quot;Elias. It&#x27;s a misunderstanding. Megan&#x27;s emotional right now, we&#x27;re going through a—&quot;</p><p>&quot;I&#x27;m withdrawing our indication of interest,&quot; Elias said. &quot;My counsel will put it in writing to your bankers this afternoon.&quot;</p><p>Three hundred million dollars, gone in two sentences.</p><p>On his way out, Elias paused by my chair. For half a second, his eyes rested on mine.</p><p>&quot;For what it&#x27;s worth,&quot; he said quietly, &quot;I&#x27;d have asked you about the latency, too.&quot;</p><p>Then he was gone, his team filing out behind him.</p><p class="scene-break">* * *</p><p>Bryce snapped.</p><p>&quot;Out.&quot; He didn&#x27;t raise his voice the first time. &quot;Everyone out.&quot;</p><p>The IR team scattered. Lena didn&#x27;t meet my eyes. Taylor hovered by the door, tears already brimming, waiting for him to say her name.</p><p>He didn&#x27;t.</p><p>&quot;Taylor. Out.&quot;</p><p>She left. The door swung shut on its slow hinge.</p><p>Bryce put both palms flat on the glass table and leaned over them, breathing hard.</p><p>&quot;Do you have any idea what you just did?&quot;</p><p>I stayed in my chair.</p><p>&quot;Varga was the anchor,&quot; he said. &quot;The <em>anchor</em>, Meg. Every fund in the book is going to hear he walked by tonight. You just knocked a billion dollars off our valuation in five minutes.&quot;</p><p>Even now, he thought I&#x27;d come to heel for the company. Because I always had.</p><p>I looked at him. My pulse roared in my ears. My voice came out flat and polite.</p><p>&quot;I&#x27;m just support. Behind the scenes.&quot; I tilted my head. &quot;What does any of this have to do with me?&quot;</p><p>He laughed. It came out ugly, like something tearing.</p><p>&quot;You know what your problem is? You think the code makes you important.&quot; He straightened up and pointed at the window, at the city, at the billboards with his face on them. &quot;Nobody out there knows who wrote the code. They know me. Who&#x27;s ever going to know your name, Meg?&quot;</p><p>I didn&#x27;t answer.</p><p>&quot;I was going to let you leave with some dignity,&quot; he said. &quot;Some money. A nice story. But if you want to play it like this, don&#x27;t come crying to me when I bury you.&quot;</p><p>I stood up, picked up the forged email, folded it in half and put it in my pocket.</p><p>I walked out.</p><p>The door hadn&#x27;t fully closed behind me when I heard glass hit the wall. His water tumbler, probably. The heavy crystal one I&#x27;d given him when we closed our Series A.</p><p>I didn&#x27;t flinch.</p><p class="scene-break">* * *</p><p>Noelle was waiting outside my office like a bodyguard. She took one look at my face and shut the door behind us.</p><p>&quot;Varga?&quot;</p><p>&quot;Withdrew.&quot;</p><p>She swore, quietly and creatively, in two languages.</p><p>I sat down and opened my laptop. The one Bryce had carried back to me on Friday, smiling.</p><p>I went to my sent folder.</p><p>Friday afternoon. 3:12 p.m., a reply to a vendor. 5:31 p.m., a note to my team about the storage array.</p><p>Nothing at 4:47.</p><p>I checked the trash. The deleted-items folder. The server-side recovery folder, the one most people don&#x27;t know exists.</p><p>There it was. Sent at 4:47 p.m. Deleted at 4:48 p.m.</p><p>Someone had sat at my keyboard, written as me, hit send, and cleaned up after themselves in under a minute.</p><p>Noelle read it over my shoulder. Her breath caught.</p><p>I didn&#x27;t say anything for a while. I was thinking about a cap table.</p><p><em>Megan S. Cho — Class A Common.</em> One vote per share.</p><p>I thought I&#x27;d signed away ninety percent of my say in my own company without noticing. I&#x27;d been ready to believe I was careless. That was easier than the other thing.</p><p>But I wasn&#x27;t careless. I&#x27;d never been careless in my life.</p><p>&quot;Noelle,&quot; I said. &quot;Write down the exact time Nolan picked up my laptop last Wednesday, and the exact time Bryce brought it back.&quot;</p><p>She was already reaching for a pen. &quot;Why?&quot;</p><p>I looked at the screen. At my own name in the <em>From</em> line.</p><p>&quot;Because this isn&#x27;t the first time someone&#x27;s signed for me,&quot; I said. &quot;I&#x27;m starting to think it&#x27;s just the first time I caught it.&quot;</p>
+    <nav class="chapter-nav" aria-label="Chapter navigation">
+      <a class="nav-link" href="../02/index.html">Previous chapter</a>
+      <a class="nav-link" href="../04/index.html">Next chapter</a>
+    </nav>
+    <p><a class="btn" href="../../index.html">Back to library</a></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>J.A.Y.</p>
+      <p>Some stories are for readers 21 and over.</p>
+      <p>All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="../../../assets/site.js"></script>
+</body>
+</html>

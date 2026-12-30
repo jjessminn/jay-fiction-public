@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Half of Everything · Chapter 7</title>
+  <link rel="stylesheet" href="../../../assets/site.css">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem("jay-theme") || "light";
+        document.documentElement.setAttribute("data-theme", theme);
+        var raw = localStorage.getItem("jay-font");
+        var font = raw === null ? 1 : Number(raw);
+        var steps = [1, 1.15, 1.3, 1.5, 1.75];
+        if (font >= 0 && font < steps.length) {
+          document.documentElement.style.setProperty("--read-size", steps[font] + "rem");
+        }
+        var age = localStorage.getItem("jay-age-21");
+        if (age !== "yes" && age !== "no") {
+          document.documentElement.classList.add("age-pending");
+        }
+        var pageRating = "16+";
+        if (age === "no" && pageRating && parseInt(pageRating, 10) > 16) {
+          window.location.replace("../../../index.html");
+        }
+      } catch (e) {
+        document.documentElement.classList.add("age-pending");
+      }
+    })();
+  </script>
+</head>
+<body class="reader" data-library-href="../../../index.html" data-story-rating="16+">
+  <div class="age-gate" data-age-gate hidden>
+    <div class="age-card">
+      <p class="age-kicker">J.A.Y.</p>
+      <h1>Are you 21 or older?</h1>
+      <p>Some stories are for readers 21 and over.</p>
+      <div class="age-actions">
+        <button class="btn btn-primary" type="button" data-age-yes>Yes, I'm 21 or older</button>
+        <button class="btn" type="button" data-age-no>No, I'm under 21</button>
+      </div>
+    </div>
+  </div>
+  <header class="reader-toolbar">
+    <div class="wrap header-row">
+      <a class="brand" href="../../../index.html">
+        <strong>J.A.Y.</strong>
+        <span>Stories to read</span>
+      </a>
+      <div class="reader-tools">
+        
+        <button class="icon-btn" type="button" data-font-smaller aria-label="Smaller text">A−</button>
+        <button class="icon-btn" type="button" data-font-bigger aria-label="Bigger text">A+</button>
+        
+        <button class="icon-btn" type="button" data-theme-toggle>Dark mode</button>
+      </div>
+    </div>
+  </header>
+  
+  <main class="chapter">
+    <p><a class="btn" href="../index.html">Chapter list</a></p>
+    <h1>Chapter 7: Red-Eye</h1>
+    <p class="pov">Megan</p><p>At 2:14 a.m. Pacific time on March 9th, three years ago, I was somewhere over the Pacific Ocean.</p><p>I knew it before I checked. I checked anyway. Engineers don&#x27;t trust memory; we trust logs.</p><p>I pulled up my old email on Whitney&#x27;s dining table while she and Nestor watched. <em>Your itinerary: Seoul Incheon (ICN) to San Francisco (SFO).</em> Departing March 9th, 5:40 p.m. Korea time. Arriving March 9th, 11:05 a.m. Pacific.</p><p>I did the math on a napkin, because my hands wanted something to do.</p><p>&quot;Korea&#x27;s seventeen hours ahead in March. Takeoff at 5:40 p.m. there is 12:40 a.m. here.&quot; I wrote it down. &quot;So at 2:14 a.m. Pacific, I&#x27;d been in the air an hour and a half.&quot;</p><p>&quot;Wi-Fi?&quot; Nestor asked.</p><p>&quot;No. Old plane. I remember because I couldn&#x27;t send my team the notes I&#x27;d written on the way to the airport. I wrote them in the notes app and sent them when we landed.&quot;</p><p>I scrolled to my sent folder from that morning. There it was. 11:31 a.m., March 9th. <em>Sorry for the delay, plane had no wifi. Notes from the trip below.</em> Sent from my tablet.</p><p>Whitney didn&#x27;t say anything. She was looking at the grid of gray text on her laptop. The e-signature certificate.</p><p><em>Signed: 03/09, 02:14:07 AM PT. IP address: 73.162.—</em></p><p>She read the rest of the number out loud, then looked at me.</p><p>&quot;Does that mean anything to you?&quot;</p><p>I didn&#x27;t need to look it up. I&#x27;d set up our home router myself. I&#x27;d typed that address into a dozen configuration screens.</p><p>&quot;It&#x27;s our house,&quot; I said. &quot;It&#x27;s the internet at our house in Palo Alto.&quot;</p><p>Nobody spoke for a while.</p><p>Nestor took off his reading glasses and folded them very carefully.</p><p>Whitney got up, went to the kitchen and came back with three glasses and a bottle of whisky she&#x27;d been saving for something. She poured two fingers into each glass. She drank hers in one go.</p><p>I didn&#x27;t touch mine.</p><p>I was thinking about my laptop on the kitchen counter, charging, while I sat in a window seat over the ocean with my tablet and my notes and a cup of airline barley tea.</p><p>I was thinking about who else had the password to that laptop.</p><p>We&#x27;d shared passwords since college. It had seemed like the most natural thing in the world. <em>What&#x27;s mine is yours.</em></p><p>He hadn&#x27;t even had to break anything. He&#x27;d just opened it.</p><p>&quot;He did it in our kitchen,&quot; I said.</p><p>It came out very quiet.</p><p>Whitney reached over and put her hand on my wrist. She didn&#x27;t say <em>I&#x27;m sorry</em>. She knew I&#x27;d hate it.</p><p>&quot;Okay,&quot; she said, after a moment. Her lawyer voice was coming back, the one that made opposing counsel straighten their ties. &quot;Here&#x27;s what that piece of paper is, Meg. It&#x27;s a forged stockholder consent. If it&#x27;s void, your shares were never converted. They&#x27;re still Class B. Ten votes each. Then and now.&quot;</p><p>I looked at her.</p><p>&quot;Which means,&quot; she went on, &quot;that for three years, Bryce has been running Corvid on votes that legally belonged to you.&quot;</p><p class="scene-break">* * *</p><p>We worked through the weekend.</p><p>Nestor handled the divorce side. He drafted a supplemental declaration about the forged consent and asked the family court to keep every restraining order in place. He also added the condo to our list. Noelle had found its address in Taylor&#x27;s posts. Public records showed it had been bought eight months ago by an LLC called Bayview Harbor Holdings. Nestor wanted to know where that LLC&#x27;s money came from.</p><p>Whitney handled Delaware.</p><p>Corvid was a Delaware corporation, like most companies its size. Disputes about who owned which shares and how many votes they carried went to the Delaware Court of Chancery. No jury. A judge who did nothing but corporate cases. And when a case couldn&#x27;t wait, the court could move very fast.</p><p>&quot;We&#x27;re asking for three things,&quot; Whitney told me on Saturday night, pacing her living room in socks. &quot;One, a ruling that the 2023 consent is void and your shares are still Class B. Two, an expedited trial. Weeks, not years. Three, a status quo order until then.&quot;</p><p>&quot;Meaning?&quot;</p><p>&quot;Meaning nobody touches the company&#x27;s share structure while we fight. No new shares issued. No board changes. No sneaky votes. Corvid freezes in place exactly as it is today, with a footnote that says the judge is watching.&quot;</p><p>Noelle, cross-legged on the floor with three laptops around her like a fort, looked up.</p><p>&quot;Can he fight it?&quot;</p><p>&quot;He can try.&quot; Whitney stopped pacing. &quot;But his own records have your flight on one side and his home internet on the other. I&#x27;ve seen a lot of bad facts for a defendant. These are some of the worst.&quot;</p><p class="scene-break">* * *</p><p>At eleven on Sunday morning, my phone rang with a number I&#x27;d saved months ago and never expected to call me on a weekend.</p><p><em>Elias Varga.</em></p><p>I stared at it through three rings. Then I took it out onto the back step, beside the lemon tree.</p><p>&quot;Ms. Cho.&quot; That low, unhurried voice. &quot;I&#x27;m sorry to call on a Sunday.&quot;</p><p>&quot;No, you&#x27;re not.&quot;</p><p>A pause. Then something that might have been a laugh. &quot;No. I&#x27;m not. I wanted to reach you before your lawyers told you not to talk to me.&quot;</p><p>&quot;They&#x27;ll tell me that anyway.&quot;</p><p>&quot;Then I&#x27;ll be quick.&quot; I heard a door close on his end. &quot;You read the paper this week. You know Corvid postponed.&quot;</p><p>&quot;I know.&quot;</p><p>&quot;Bryce&#x27;s people have been calling my partners. They say the forged email was a misunderstanding. They say you&#x27;re unstable, that you&#x27;ve left, that the model will be fine without you.&quot; A beat. &quot;I don&#x27;t care about the email anymore. I care about one thing.&quot;</p><p>I waited.</p><p>&quot;When this is over,&quot; Elias said, &quot;however it ends. Is that model still yours to stand behind?&quot;</p><p>I didn&#x27;t answer right away.</p><p>I thought about the paint bucket. The fingerless gloves. The credit union in Sacramento. Nine years of retraining, rebuilding, waking up at three in the morning to fix a drift in the false-positive rate before a bank noticed.</p><p>&quot;The code belongs to Corvid,&quot; I said carefully. &quot;That&#x27;s how it should be. I&#x27;m not taking anything that isn&#x27;t mine.&quot;</p><p>&quot;That&#x27;s not what I asked.&quot;</p><p>&quot;I know what you asked.&quot; I looked at the lemon tree. &quot;If the company is run honestly, I&#x27;ll stand behind every line of it. If it isn&#x27;t, I won&#x27;t stand behind any of it. Including the parts I wrote.&quot;</p><p>The silence went on long enough that I thought the call had dropped.</p><p>&quot;That&#x27;s a better answer than the one I was hoping for,&quot; he said finally.</p><p>&quot;What were you hoping for?&quot;</p><p>&quot;I was hoping you&#x27;d say yes.&quot; Another pause. &quot;I&#x27;m glad you didn&#x27;t. A yes would have meant you&#x27;d stand behind it no matter who ran it. That&#x27;s the problem I almost bought last week.&quot;</p><p>I didn&#x27;t know what to say to that.</p><p>&quot;I won&#x27;t call again until the court has ruled,&quot; Elias said. &quot;It wouldn&#x27;t be fair to you. Or to my fund.&quot;</p><p>&quot;That&#x27;s very proper of you.&quot;</p><p>&quot;I&#x27;m a very proper man, Ms. Cho.&quot; The not-quite-laugh again. &quot;Most days.&quot;</p><p>He hung up first.</p><p>I sat on the step for a while after that, with the phone warm in my hand, and didn&#x27;t let myself think about why.</p><p class="scene-break">* * *</p><p>Whitney filed at 8:00 a.m. Monday, Eastern time. Five in the morning in San Francisco.</p><p>I was awake. I&#x27;d been awake since three. Noelle had fallen asleep on the floor with her head on a cushion, one hand still on her trackpad. Whitney sat at the dining table in yesterday&#x27;s sweater, refreshing the court&#x27;s filing system with the patience of a cat at a mousehole.</p><p>At 5:07 a.m., it went through.</p><p>She turned her laptop around so I could see.</p><p>A case number. A filing stamp. And at the top of the complaint, in plain capitals, centered on the page the way every court in America has done it for two hundred years:</p><p><em>MEGAN S. CHO, Plaintiff, v. BRYCE LINDGREN and CORVID SYSTEMS, INC., Defendants.</em></p><p>I read my own name.</p><p>Then I read it again.</p><p>A week ago, in a glass conference room, he&#x27;d pointed at the billboards with his face on them and asked me who would ever know my name.</p><p>The court reporters would. The Delaware Chancery bar would. Every banker, every board member, every fund that had ever bought or wanted to buy a single share of Corvid.</p><p>By noon, so would the business press.</p><p><em>Cho v. Lindgren.</em></p><p>Whitney watched my face.</p><p>&quot;You okay?&quot;</p><p>&quot;Yes,&quot; I said. And for the first time in eight days, it was true.</p><p>On the floor, Noelle stirred, squinted up at the screen, and read the caption with sleep in her voice.</p><p>&quot;Oh,&quot; she said. &quot;Oh, he&#x27;s going to <em>hate</em> that.&quot;</p>
+    <nav class="chapter-nav" aria-label="Chapter navigation">
+      <a class="nav-link" href="../06/index.html">Previous chapter</a>
+      <a class="nav-link" href="../08/index.html">Next chapter</a>
+    </nav>
+    <p><a class="btn" href="../../index.html">Back to library</a></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>J.A.Y.</p>
+      <p>Some stories are for readers 21 and over.</p>
+      <p>All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="../../../assets/site.js"></script>
+</body>
+</html>

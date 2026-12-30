@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Not His Wife Anymore · J.A.Y.</title>
+  <link rel="stylesheet" href="../../assets/site.css">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem("jay-theme") || "light";
+        document.documentElement.setAttribute("data-theme", theme);
+        var raw = localStorage.getItem("jay-font");
+        var font = raw === null ? 1 : Number(raw);
+        var steps = [1, 1.15, 1.3, 1.5, 1.75];
+        if (font >= 0 && font < steps.length) {
+          document.documentElement.style.setProperty("--read-size", steps[font] + "rem");
+        }
+        var age = localStorage.getItem("jay-age-21");
+        if (age !== "yes" && age !== "no") {
+          document.documentElement.classList.add("age-pending");
+        }
+        var pageRating = "16+";
+        if (age === "no" && pageRating && parseInt(pageRating, 10) > 16) {
+          window.location.replace("../../index.html");
+        }
+      } catch (e) {
+        document.documentElement.classList.add("age-pending");
+      }
+    })();
+  </script>
+</head>
+<body class="" data-library-href="../../index.html" data-story-rating="16+">
+  <div class="age-gate" data-age-gate hidden>
+    <div class="age-card">
+      <p class="age-kicker">J.A.Y.</p>
+      <h1>Are you 21 or older?</h1>
+      <p>Some stories are for readers 21 and over.</p>
+      <div class="age-actions">
+        <button class="btn btn-primary" type="button" data-age-yes>Yes, I'm 21 or older</button>
+        <button class="btn" type="button" data-age-no>No, I'm under 21</button>
+      </div>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="../../index.html">
+        <strong>J.A.Y.</strong>
+        <span>Stories to read</span>
+      </a>
+      <div class="header-actions">
+        
+        <button class="icon-btn" type="button" data-theme-toggle>Dark mode</button>
+      </div>
+    </div>
+  </header>
+  
+  <main class="wrap">
+    <p><a class="btn" href="../../index.html">Back to all stories</a></p>
+    <section class="story-hero">
+      <img src="../../media/covers/00001-reader.webp" alt="Cover of Not His Wife Anymore" width="720" height="1280">
+      <div class="story-copy">
+        <h1>Not His Wife Anymore</h1>
+        <p>by J.A.Y.</p>
+        <p class="rating-line">Rating: 16+</p>
+        <div class="meta"><span class="badge">Romance</span><span class="badge">Drama</span><span class="badge">London</span><span class="badge">Strong Heroine</span><span class="badge">Second Chance</span><span class="badge">Mistaken Identity</span></div>
+        <p class="content-notes">Content notes: infidelity, emotional neglect, illness</p>
+        <p>Imogen Fairfax married Jon Mercer because of a memory: a boy under a banquet table who drew her a house on a napkin when she was eight. Two years later, his girlfriend&#x27;s out-of-office tells half of London where her husband really is.</p>
+        <p><a class="btn btn-primary" href="01/index.html">Start reading</a></p>
+      </div>
+    </section>
+    <h2>Chapters</h2>
+    <nav class="chapter-list" aria-label="Chapters">
+      <a class="chapter-link" href="01/index.html">Chapter 1: Low Water</a><a class="chapter-link" href="02/index.html">Chapter 2: Thirty-One Floors</a><a class="chapter-link" href="03/index.html">Chapter 3: Four Seconds</a><a class="chapter-link" href="04/index.html">Chapter 4: The Mercer Boy</a><a class="chapter-link" href="05/index.html">Chapter 5: Jon</a><a class="chapter-link" href="06/index.html">Chapter 6: Key Person</a><a class="chapter-link" href="07/index.html">Chapter 7: Sole Applicant</a><a class="chapter-link" href="08/index.html">Chapter 8: Served</a><a class="chapter-link" href="09/index.html">Chapter 9: Moving Out</a><a class="chapter-link" href="10/index.html">Chapter 10: Edward</a><a class="chapter-link" href="11/index.html">Chapter 11: Same Office</a><a class="chapter-link" href="12/index.html">Chapter 12: Off the Project</a><a class="chapter-link" href="13/index.html">Chapter 13: Amber</a><a class="chapter-link" href="14/index.html">Chapter 14: Final Order</a><a class="chapter-link" href="15/index.html">Chapter 15: The Offer</a><a class="chapter-link" href="16/index.html">Chapter 16: The Lantern Trust</a><a class="chapter-link" href="17/index.html">Chapter 17: The Napkin</a><a class="chapter-link" href="18/index.html">Chapter 18: Twenty-Eight Days</a><a class="chapter-link" href="19/index.html">Chapter 19: Guest List</a><a class="chapter-link" href="20/index.html">Chapter 20: The Way Out</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>J.A.Y.</p>
+      <p>Some stories are for readers 21 and over.</p>
+      <p>All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="../../assets/site.js"></script>
+</body>
+</html>
