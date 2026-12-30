@@ -209,6 +209,9 @@
         tagBlock.open = false;
         const summary = tagBlock.querySelector("summary");
         if (summary) summary.textContent = "Choose a tag";
+        document.querySelectorAll('[data-filter="tag"]').forEach(function (btn) {
+          btn.setAttribute("aria-pressed", btn.getAttribute("data-value") === "All" ? "true" : "false");
+        });
       }
     });
   }

@@ -7,13 +7,15 @@
       "rating": "16+",
       "genres": [
         "Romance",
-        "Drama"
+        "Drama",
+        "Josei"
       ],
       "tags": [
-        "London",
-        "Strong Heroine",
+        "Divorce",
         "Second Chance",
-        "Mistaken Identity"
+        "Slow Burn",
+        "Female Protagonist",
+        "CEO"
       ],
       "summary": "Imogen Fairfax married Jon Mercer because of a memory: a boy under a banquet table who drew her a house on a napkin when she was eight. Two years later, his girlfriend's out-of-office tells half of London where her husband really is.",
       "content_notes": [
@@ -27,13 +29,13 @@
       "title": "Not His to Give",
       "rating": "16+",
       "genres": [
-        "Drama"
+        "Drama",
+        "Josei"
       ],
       "tags": [
-        "London",
-        "Betrayal",
-        "Strong Heroine",
-        "Family"
+        "Female Protagonist",
+        "Strong Female Lead",
+        "Divorce"
       ],
       "summary": "Becca Faulkner has followed her colonel husband through eleven Army houses in twenty years. The night their daughter Natalie gets into her dream architecture school, Becca finds an email that changes everything.",
       "content_notes": [
@@ -49,13 +51,13 @@
       "rating": "16+",
       "genres": [
         "Drama",
-        "Thriller"
+        "Thriller",
+        "Mystery"
       ],
       "tags": [
-        "Kidnapping",
-        "Presumed Dead",
-        "Hidden Talent",
-        "Strong Heroine"
+        "Female Protagonist",
+        "Strong Female Lead",
+        "Revenge"
       ],
       "summary": "She can't scream. So when the men call her husband for a ransom, she breathes into the phone instead. Rachel Lau hasn't spoken since a car crash at five.",
       "content_notes": [
@@ -71,13 +73,16 @@
       "title": "The Third Floor",
       "rating": "16+",
       "genres": [
-        "Drama"
+        "Drama",
+        "Romance",
+        "Josei"
       ],
       "tags": [
-        "Betrayal",
+        "Divorce",
         "Second Chance",
-        "Small Town",
-        "Strong Heroine"
+        "Adultery",
+        "Female Protagonist",
+        "Slow Burn"
       ],
       "summary": "She gave her husband a kidney. Six weeks later, he asked for space. Kelsey Strickland is a hairstylist in a small North Carolina town.",
       "content_notes": [
@@ -91,12 +96,14 @@
       "title": "Not in Any Photo",
       "rating": "16+",
       "genres": [
-        "Drama"
+        "Drama",
+        "Mystery"
       ],
       "tags": [
-        "Betrayal",
-        "Cheating",
-        "Strong Heroine"
+        "Adultery",
+        "Revenge",
+        "Female Protagonist",
+        "Strong Female Lead"
       ],
       "summary": "For ten years, Han Zhiyuan never took a single photo of his fiancée. On her thirty-second birthday, Shen Jiayi flies three hours west to surprise her best friend.",
       "content_notes": [
@@ -115,10 +122,9 @@
         "Fantasy"
       ],
       "tags": [
-        "Werewolf",
-        "Strong Heroine",
-        "Second Chance",
-        "Family Favouritism"
+        "Revenge",
+        "Female Protagonist",
+        "Strong Female Lead"
       ],
       "summary": "Every quarter for three years, Jordan Pike's fated mate has sent twelve gift boxes to her family's table. Her older sister Brittany picks first. Jordan gets the rest.",
       "content_notes": [
@@ -137,9 +143,10 @@
         "Thriller"
       ],
       "tags": [
-        "Rebirth",
-        "Second Chance",
-        "Strong Heroine"
+        "Regression",
+        "Revenge",
+        "Female Protagonist",
+        "Strong Female Lead"
       ],
       "summary": "Nikki Sadowski died eleven days after her daughter was born. Then she woke up in her childhood bedroom in South Philadelphia, the night before her wedding.",
       "content_notes": [
@@ -156,12 +163,13 @@
       "rating": "18+",
       "genres": [
         "Romance",
-        "Drama"
+        "Drama",
+        "Josei"
       ],
       "tags": [
-        "Fake Dating",
-        "Strong Heroine",
-        "Family"
+        "Female Protagonist",
+        "Slow Burn",
+        "Strong Female Lead"
       ],
       "summary": "Two years ago, Trina Dizon's fiancé left without explaining why. Now her grandmother tells the family group chat that Trina has a new boyfriend: a trauma surgeon Trina has never met.",
       "content_notes": [
@@ -179,9 +187,10 @@
         "Romance"
       ],
       "tags": [
-        "Rebirth",
-        "Second Chance",
-        "Strong Heroine"
+        "Regression",
+        "Revenge",
+        "Female Protagonist",
+        "Strong Female Lead"
       ],
       "summary": "Tatum Vogel died at twenty-four with nobody left to call. She wakes up eighteen again, on the Sunday her father announces he's handing the family lumber company to her uncle.",
       "content_notes": [
@@ -198,12 +207,13 @@
       "title": "The Empty Seat Beside Me",
       "rating": "18+",
       "genres": [
-        "Romance"
+        "Romance",
+        "Drama"
       ],
       "tags": [
-        "Betrayal",
-        "Strong Heroine",
-        "Second Chance"
+        "Female Protagonist",
+        "Second Chance",
+        "Strong Female Lead"
       ],
       "summary": "One week before their flight to London, Nadia Ross overhears her boyfriend of three years laughing in a gold-walled lounge. Gavin has canceled his seat.",
       "content_notes": [
@@ -220,16 +230,16 @@
         "Drama"
       ],
       "tags": [
-        "Betrayal",
-        "Domestic Violence",
-        "Cheating"
+        "Male Protagonist",
+        "Revenge",
+        "Tragedy"
       ],
       "summary": "Six years into his marriage, architect Lucas Hale finally gets what he has begged for. Then someone pounds on the front door.",
       "content_notes": [
         "assault",
         "cheating",
         "domestic violence",
-        "same-sex relationship",
+        {"text": "same-sex relationship", "highlight": true},
         "mature themes"
       ]
     },
@@ -243,8 +253,8 @@
       ],
       "tags": [
         "Transmigration",
-        "System",
-        "Strong Heroine"
+        "Female Protagonist",
+        "Strong Female Lead"
       ],
       "summary": "Ten years ago, Yvette Carter and I woke up inside a novel. A twisted little redemption romance. And a voice in our heads, calling itself the System, gave us each a job.",
       "content_notes": [
@@ -262,9 +272,10 @@
         "Thriller"
       ],
       "tags": [
-        "Rebirth",
-        "Betrayal",
-        "Strong Heroine"
+        "Regression",
+        "Revenge",
+        "Female Protagonist",
+        "Strong Female Lead"
       ],
       "summary": "Two million dollars, meant for children with cancer, vanished from the Pruitt Children's Foundation. My foster sister took it. In my first life, I served three years of a twelve-year sentence for her.",
       "content_notes": [
@@ -282,8 +293,10 @@
         "Romance"
       ],
       "tags": [
-        "Viral Video",
-        "Strong Heroine"
+        "Adultery",
+        "Revenge",
+        "Female Protagonist",
+        "Strong Female Lead"
       ],
       "summary": "Brandon put the card in my hands like it was something precious. Haley has been deaf since she was seven.",
       "content_notes": [
@@ -297,11 +310,14 @@
       "rating": "16+",
       "genres": [
         "Romance",
-        "Drama"
+        "Drama",
+        "Josei"
       ],
       "tags": [
-        "Strong Heroine",
-        "Slow Burn"
+        "Slow Burn",
+        "Office Romance",
+        "Female Protagonist",
+        "Strong Female Lead"
       ],
       "summary": "In six years, I never once walked into Aldrich's study without knocking. Three knocks. Not two, not four.",
       "content_notes": [
@@ -314,11 +330,15 @@
       "title": "Half of Everything",
       "rating": "16+",
       "genres": [
-        "Drama"
+        "Drama",
+        "Josei"
       ],
       "tags": [
-        "Betrayal",
-        "Strong Heroine"
+        "Divorce",
+        "Adultery",
+        "Revenge",
+        "Female Protagonist",
+        "Strong Female Lead"
       ],
       "summary": "The night before Corvid's IPO pricing week began, my husband didn't come home. I knew exactly where he was. Taylor made sure of that.",
       "content_notes": [
@@ -335,9 +355,9 @@
         "Romance"
       ],
       "tags": [
-        "Werewolf",
-        "Family Favouritism",
-        "Strong Heroine"
+        "Revenge",
+        "Female Protagonist",
+        "Strong Female Lead"
       ],
       "summary": "You understand what you're asking for, Miss Rask. Beta Amos Lindqvist didn't say it like a question.",
       "content_notes": [
@@ -350,12 +370,13 @@
       "title": "Somebody Has to Drive",
       "rating": "16+",
       "genres": [
-        "Drama"
+        "Drama",
+        "Mystery"
       ],
       "tags": [
-        "Viral Video",
-        "No Romance",
-        "Strong Heroine"
+        "Revenge",
+        "Female Protagonist",
+        "Strong Female Lead"
       ],
       "summary": "The inn in the mountains above Yamanouchi opened its rooms for the following January at midnight Japan time, which was nine o'clock on a Thursday morning in Minneapolis, and I had set three alarms.",
       "content_notes": [
@@ -372,9 +393,10 @@
         "Romance"
       ],
       "tags": [
-        "Rebirth",
-        "Vampire",
-        "Strong Heroine"
+        "Regression",
+        "Revenge",
+        "Female Protagonist",
+        "Vampire"
       ],
       "summary": "The last thing I remember from my first life is the sound of an engine changing gear.",
       "content_notes": [
@@ -389,12 +411,14 @@
       "rating": "18+",
       "genres": [
         "Drama",
-        "Romance"
+        "Romance",
+        "Mystery"
       ],
       "tags": [
-        "Family Favouritism",
-        "Recordings",
-        "Strong Heroine"
+        "Amnesia",
+        "Revenge",
+        "Female Protagonist",
+        "Strong Female Lead"
       ],
       "summary": "I spent four years loving Simon Ballard so loudly that half of Westchester knew about it.",
       "content_notes": [

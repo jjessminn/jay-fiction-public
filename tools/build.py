@@ -137,6 +137,32 @@ def parse_story(path: Path) -> dict:
     return {"title": title, "chapters": chapters}
 
 
+WARNING_ICON = (
+    '<svg class="warning-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false">'
+    '<path fill="currentColor" d="M12 3.2 22 20.5H2L12 3.2zm0 5.3c-.6 0-1 .4-1 1v5.2c0 .6.4 1 1 1s1-.4 1-1V9.5c0-.6-.4-1-1-1zm0 9.2a1.15 1.15 0 1 0 0 2.3 1.15 1.15 0 0 0 0-2.3z"/>'
+    "</svg>"
+)
+
+
+def note_parts(note: str | dict) -> tuple[str, bool]:
+    if isinstance(note, dict):
+        return str(note.get("text", "")), bool(note.get("highlight"))
+    return str(note), False
+
+
+def warning_box(rating: str, notes: list) -> str:
+    chips = []
+    for note in notes:
+        text, highlight = note_parts(note)
+        css = ' class="highlight"' if highlight else ""
+        chips.append(f"<li{css}><strong>{html.escape(text)}</strong></li>")
+    chips = "".join(chips)
+    return f"""<aside class="content-warning" role="note">
+      <div class="warning-head">{WARNING_ICON}<h2>Content warning · Rated {html.escape(rating)}</h2></div>
+      <ul class="warning-notes">{chips}</ul>
+    </aside>"""
+
+
 def page_shell(title: str, body: str, depth: int, reader: bool = False, rating: str | None = None) -> str:
     prefix = "../" * depth
     rating_attr = f' data-story-rating="{html.escape(rating)}"' if rating else ""
@@ -247,7 +273,8 @@ def build() -> None:
     chips.append('<button class="chip" type="button" data-filter="genre" data-value="All" aria-pressed="true">All</button>')
     blocked = {"lgbtq+", "lgbtq", "gay", "same-sex", "same sex"}
     for g in genres:
-        if g.strip().lower() in blocked:
+        glow = g.strip().lower()
+        if glow in blocked or any(bad in glow for bad in ("lgbtq", "yaoi", "yuri", "lesbian", "same-sex", "shounen-ai", "shoujo-ai")) or glow in {"bl", "gl", "gay"}:
             raise SystemExit(f"Blocked genre on the site: {g}")
         chips.append(f'<button class="chip" type="button" data-filter="genre" data-value="{html.escape(g)}" aria-pressed="false">{html.escape(g)}</button>')
     chips.append("</div></div>")
@@ -256,11 +283,23 @@ def build() -> None:
     for r in ratings:
         chips.append(f'<button class="chip" type="button" data-filter="rating" data-value="{html.escape(r)}" aria-pressed="false">{html.escape(r)}</button>')
     chips.append("</div></div>")
-    chips.append('<details class="filter-block tag-block"><summary>Choose a tag</summary><div class="chip-row">')
+    tag_counts = {}
+    for s in stories:
+        for t in s["tags"]:
+            tag_counts[t] = tag_counts.get(t, 0) + 1
+    popular = [t for t in tags if tag_counts.get(t, 0) >= 3]
+    extra = [t for t in tags if t not in popular]
+    chips.append('<div class="filter-block"><h2>Popular tags</h2><div class="chip-row">')
     chips.append('<button class="chip" type="button" data-filter="tag" data-value="All" aria-pressed="true">All</button>')
-    for t in tags:
-        if t.strip().lower() in blocked or "same-sex" in t.lower() or "lgbtq" in t.lower():
+    for t in popular + extra:
+        low = t.strip().lower()
+        if low in blocked or any(bad in low for bad in ("same-sex", "lgbtq", "yaoi", "yuri", "lesbian", "shounen-ai", "shoujo-ai")) or low in {"bl", "gl", "gay"}:
             raise SystemExit(f"Blocked tag on the site: {t}")
+    for t in popular:
+        chips.append(f'<button class="chip" type="button" data-filter="tag" data-value="{html.escape(t)}" aria-pressed="false">{html.escape(t)}</button>')
+    chips.append("</div></div>")
+    chips.append('<details class="filter-block tag-block"><summary>Choose a tag</summary><div class="chip-row">')
+    for t in extra:
         chips.append(f'<button class="chip" type="button" data-filter="tag" data-value="{html.escape(t)}" aria-pressed="false">{html.escape(t)}</button>')
     chips.append("</div></details>")
 
@@ -315,7 +354,7 @@ def build() -> None:
                 f'<a class="chapter-link" href="{ch["num"]:02d}/index.html">Chapter {ch["num"]}: {html.escape(ch["title"])}</a>'
             )
         tags = "".join(f'<span class="badge">{html.escape(t)}</span>' for t in s["tags"])
-        notes = ", ".join(s.get("content_notes") or s["tags"])
+        notes = s.get("content_notes") or []
         story_body = f"""
   <main class="wrap">
     <p><a class="btn" href="../../index.html">Back to all stories</a></p>
@@ -326,11 +365,11 @@ def build() -> None:
         <p>by J.A.Y.</p>
         <p class="rating-line">Rating: {html.escape(s["rating"])}</p>
         <div class="meta">{''.join(f'<span class="badge">{html.escape(g)}</span>' for g in s["genres"])}{tags}</div>
-        <p class="content-notes">Content notes: {html.escape(notes)}</p>
-        <p>{html.escape(s["summary"])}</p>
-        <p><a class="btn btn-primary" href="01/index.html">Start reading</a></p>
       </div>
     </section>
+    {warning_box(s["rating"], notes)}
+    <p class="story-summary">{html.escape(s["summary"])}</p>
+    <p><a class="btn btn-primary" href="01/index.html">Start reading</a></p>
     <h2>Chapters</h2>
     <nav class="chapter-list" aria-label="Chapters">
       {''.join(chapter_links)}
@@ -364,9 +403,11 @@ def build() -> None:
                 if i < len(s["chapters"]) - 1
                 else '<span class="nav-link" aria-disabled="true">Next chapter</span>'
             )
+            chapter_warning = warning_box(s["rating"], s.get("content_notes") or []) if ch["num"] == 1 else ""
             chapter_body = f"""
   <main class="chapter">
     <p><a class="btn" href="../index.html">Chapter list</a></p>
+    {chapter_warning}
     <h1>Chapter {ch["num"]}: {html.escape(ch["title"])}</h1>
     {''.join(blocks)}
     <nav class="chapter-nav" aria-label="Chapter navigation">
