@@ -6,7 +6,7 @@
 
 Brandon put the card in my hands like it was something precious.
 
-"Read it out loud, babe." He faced me square, the way he'd learned to in our first month, so I could see every word on his lips. "I wrote it for you."
+"Read it out loud, babe." He faced me square, the way he'd learned to in our first month, so I could see his lips and follow most of what he said. "I wrote it for you."
 
 I've been deaf since I was seven.
 
@@ -112,13 +112,11 @@ He wasn't on my left. He was on my right, my deaf side, the side I can't catch a
 
 And Kaylee was leaning against Brandon's shoulder, her hand curled over his sleeve. My ring was on her finger.
 
-I read her lips.
+I tried to read her lips.
 
-*Told you she wouldn't catch it.*
+I caught *she* and *catch*. The rest I guessed from the way she looked at me.
 
-Brandon caught my eye and wiggled his fingers at me. A little wave. I read him too.
-
-*Relax. It's a bit. Don't make it weird.*
+Brandon caught my eye and wiggled his fingers at me. A little wave. I caught *relax* on his lips. Then he turned his head, and I lost the rest.
 
 I stood there holding the microphone.
 
@@ -652,7 +650,7 @@ Garrett spoke first.
 
 "Because he's moving close to Kaylee for a couple months? You're calling off the wedding over a lease?"
 
-Spencer lowered his voice, though it didn't matter to me how low he went. I read every word.
+Spencer lowered his voice. It didn't help him much; I was watching his mouth, and I got enough.
 
 "Hales. You can't take something like that back."
 
@@ -1628,7 +1626,7 @@ The audiobook kept going in my ear. The lighthouse keeper's voice, still a littl
 
 I could hear him. I could hear the rain on my window too, now. Soft, like someone tapping a pencil.
 
-They still thought I was deaf.
+They still thought they could talk in front of me without my catching it.
 
 The idea came very slowly. Then all at once.
 
@@ -1636,7 +1634,7 @@ For nineteen years, my family had talked over my head. Literally. At the dinner 
 
 I'd be a ghost at my own family dinner.
 
-I just wouldn't be a deaf one.
+Only this time, they wouldn't know how much I could hear.
 
 I opened my laptop and booked the first flight out on Saturday morning. Seattle to Chicago. 6:05 a.m.
 
@@ -1698,13 +1696,13 @@ The night before, I'd had a plan to record the dinner.
 
 Noemi had stopped me, over video, signing so hard her bracelets clacked.
 
-*Illinois is an all-party consent state. You record a private conversation without everyone agreeing, that's a felony. Even live captions on your phone count. Transcribing counts. Don't give them a way to make you the criminal.*
+*Illinois is an all-party consent state. You record a private conversation without everyone agreeing, that's a felony. Don't give them a way to make you the criminal. Use live captions if you want them. Just don't record.*
 
 She was right. I'd looked it up. I'd sat on my kitchen floor in Seattle and read the statute twice.
 
-So there'd be no recording. No phone in my lap.
+So there'd be no recording. I'd use captions if I needed them, but I didn't want to spend dinner staring at my lap.
 
-Just my ears. Both of them, finally, on my side.
+I'd see what my ears could do. Both of them, finally, on my side.
 
 I wore my hair down. The implant processor is a small, flat disc that sits behind my right ear, against my head. With my hair over it, it looks like nothing. On the left, my usual hearing aid, the one they'd all seen a thousand times.
 
@@ -1770,25 +1768,27 @@ At every family dinner of my life, this is when I would go quiet and eat and smi
 
 This time, I listened.
 
-Renée, getting up to bring the gravy, murmuring to Kaylee by the kitchen door, her back to me:
+Renée got up to bring the gravy. By the kitchen door, with her back to me, she murmured something to Kaylee.
 
-"Did you print it?"
+"...print it?"
 
-"It's in Brandon's folder. Dad's going to give it to her after dessert. So it seems like his idea."
+Kaylee murmured back. The words ran together under the scrape of Spencer's knife. I caught *folder* and *dessert*. That was all.
 
-"Good. She'll sign it if it's him."
+Renée said something else. *Sign,* maybe. Or *fine.*
 
 I cut a piece of pot roast. Chewed it. My hands were very steady.
 
-Across the table, Brandon and Garrett, their heads bent toward each other, Brandon's mouth half-hidden by his water glass:
+Across the table, Brandon and Garrett bent their heads toward each other, Brandon's mouth half-hidden by his water glass.
 
-"If she won't sign, I'm done, man. Thessaly said the review closes Friday."
+"...won't sign..." Brandon said. "...done, man."
 
-"She'll sign. She always does what Dad says."
+He set the glass down for a second. His next words came out harder, and I caught one strange name in the middle of them.
 
-"She's different. Look at her. She's not even looking at me."
+"*Thessaly* said... review... Friday."
 
-"She's just tired. You know how she gets after flying. All the noise in the plane."
+Then he leaned back in toward Garrett, and the rest turned to mush. Garrett nodded. Brandon glanced at me. Garrett answered, and I only got the end, when he looked up.
+
+"...tired... after flying. All the noise in the plane."
 
 Garrett said that. My brother. He knew how planes hurt my head with the aids in.
 
@@ -1796,45 +1796,37 @@ He'd always known little things like that. Even while he was putting dead batter
 
 Then Dad got up to open another bottle of wine. Renée followed him into the kitchen.
 
-The kitchen of this house shares a wall with the dining room. The pass-through window above the sink was open a few inches. Their voices came through the gap, low and quick.
+The kitchen of this house shares a wall with the dining room. The pass-through window above the sink was open a few inches. Their voices came through the gap, muffled. I caught *Spencer*, then *note*, then nothing but the clink of glasses.
 
 The old me wouldn't even have known they were talking.
 
-"Garrett says Spencer found something," Dad said. "Some note she wrote. From that summer."
+I picked up my empty water glass and stood. The sideboard was against the same wall, right beside the pass-through. Nobody looked up as I walked over to the pitcher.
 
-"A child's scribble, Gordon."
+"...scribble, Gordon," Renée said.
 
-"It says Kaylee pushed her."
+"...says Kaylee pushed her."
 
 A pause. A cork, squeaking. I heard the squeak.
 
-"We agreed," Renée said. Very low. "In 2007. We agreed."
+"...agreed," Renée said. Very low. "...2007..."
 
-"I know what we agreed."
-
-"Kaylee was six years old. She didn't know what she was doing. She didn't know the rocks were there. You want to ruin her life over a shove? Over a game?"
-
-"It wasn't a game for Haley. She lost her—"
-
-"And telling her now gives it back?"
+I poured slowly. A few more scraps came through. *Six years old. Rocks. Ruin her life.* Then Dad said something I missed completely.
 
 Silence.
 
-Then Dad. Tired. So tired.
+Then Dad again. "...same night..." His voice rose, sharp enough to carry through the gap. "Garrett told me! He said *Kaylee pushed her!*"
 
-"Garrett told me that same night. In the hospital parking lot. He was ten and he was crying so hard he couldn't breathe. He said *Kaylee pushed her, I saw it, I saw it.*"
+"And you told him he was confused!" Renée shouted back.
 
-"And you told him he was confused."
-
-"I told him he was confused."
+"I told him he was confused!"
 
 A glass set down on the counter, hard.
 
-"Then she'll sign Brandon's paper and go back to Seattle," Renée said, "and that's the end of it. We are not reopening that summer, Gordon. Not for a scribble. Not for anything."
+They went quiet, then started again, lower. I caught *Seattle* and *Gordon* and *not reopening that summer*.
 
 The sink ran. The conversation ended.
 
-I sat at the dining room table with a fork in my hand.
+I carried my water back to the dining room table and sat down.
 
 I couldn't feel my fingers.
 
@@ -1842,9 +1834,9 @@ Across from me, Garrett was looking at me. Really looking. For the first time al
 
 He'd heard it too. I watched him hear it. I watched his face go white, then gray, the color of the lake in November.
 
-He'd been ten and crying in a parking lot. And his father had told him he was confused.
+Garrett had told him. That same night. And my father had told him he was confused.
 
-And he'd believed it. For nineteen years. Because what else could a ten-year-old do?
+For nineteen years, Dad had told me I slipped.
 
 He opened his mouth.
 
@@ -1898,7 +1890,11 @@ And Kaylee, at the end of the table, leaned toward Brandon, her head turned away
 
 The kind of whisper you only use when you know the person can't hear.
 
-"God. It's like talking to a wall. A deaf, stupid wall. Should've pushed harder."
+All I got was a breathy hiss. "...talking... wall..." Maybe she'd said something else. I couldn't be sure.
+
+Then her voice rose on the last phrase, sharp with irritation.
+
+"Should've pushed harder."
 
 She laughed. Very softly. Just for him.
 
@@ -1926,11 +1922,11 @@ Renée made a sound. A small sharp breath, like she'd touched a hot pan.
 
 "You can *hear?*" Brandon said.
 
-"I can hear a lot of things." My voice was steady. I could hear that it was steady, which was its own kind of strength. "I can hear that this paper is a lie, and that you wrote it. I can hear that Renée printed it and that Dad was supposed to hand it to me after dessert, so it would feel like his idea."
+"I can hear a lot of things." My voice was steady. I could hear that it was steady, which was its own kind of strength. "I don't hear everything. But I heard Renée ask Kaylee about printing something, and Kaylee mention a folder and *dessert.* Then Dad handed me this after dessert. And Brandon, I heard you tell Garrett you'd be done if I wouldn't sign."
 
 I turned to the kitchen pass-through.
 
-"And I can hear that my father knew the truth about the boathouse on the night it happened. Because Garrett told him. In the hospital parking lot. And Dad told him he was confused."
+"And I heard you in the kitchen, Dad. Garrett told you that same night that Kaylee pushed me off the boathouse. And you told him he was confused."
 
 Dad sat down very slowly. Like his knees had stopped working.
 
@@ -1940,7 +1936,7 @@ She laughed. A bright little laugh, too fast.
 
 "Okay, wait." She held up both hands. "Hales. Honey. I'm so happy for you, oh my God, that's amazing. But you just got that thing, right? Like, a few weeks ago?" She tilted her head. Gentle. Concerned. "I read about those. Everything sounds like robots at first. You can't actually trust what you're—"
 
-"You said *should've pushed harder.*"
+"You're right. I miss things," I said. "I missed most of what you said just now. But not the end. You said *should've pushed harder.*"
 
 The word sat in the middle of the table like a dropped plate.
 
@@ -1950,7 +1946,7 @@ Kaylee's face did nothing at all. That was the thing I'd remember later. Not pan
 
 I looked at her.
 
-"You whispered it with your hand over your mouth. You turned your face away from me first. You only do that when you're sure I can't read you."
+"You started out whispering, with your hand over your mouth. Then your voice went up. You turned your face away from me first. You only do that when you're sure I can't read you."
 
 I'd been watching her do that for nineteen years.
 
@@ -1963,6 +1959,12 @@ Garrett.
 He was still standing by the window, his back against the glass. His hands were out of his pockets now, hanging at his sides, and they were shaking.
 
 "I saw it," he said again. "I was on the dock. Hales was on the edge of the deck. She had the frog jar. Kay wanted it. Hales said no." He swallowed. "And Kay put both hands on her back and pushed."
+
+"That was you," I said to Garrett. "Dad said you told him that same night. I only caught pieces."
+
+Garrett nodded. His eyes were wet.
+
+"I told him in the hospital parking lot," he said. "While you were inside. I was crying so hard I couldn't breathe. I kept saying *Kaylee pushed her, I saw it, I saw it.* Renée was there too." He looked at Renée. "You two made a deal. Don't tell anyone. Not in 2007. Not ever."
 
 "Garrett." Renée's voice went sharp. "You were ten."
 
@@ -2028,7 +2030,7 @@ Then I tore it in half, and in half again, and set the pieces down on Renée's g
 
 Brandon went the color of the tablecloth. "How do you know her name?"
 
-"You told Garrett. Over the pot roast. You said *Thessaly says the review closes Friday.*"
+"You told Garrett. Over the pot roast. I heard *Thessaly* and *review* and *Friday.* You said her name when you put your glass down."
 
 I stood up and got my coat from the hall closet. Nobody stopped me.
 
@@ -2120,7 +2122,7 @@ All of it, mine.
 
 My flight back was Monday morning. I spent Sunday with Noemi at the Deaf coffee night, which had moved to Sundays for October.
 
-Nobody there cared that I could hear now. A few people asked about the implant. A few didn't want to talk about it, which was their right. Mostly we just signed and drank bad coffee and argued about a TV show.
+Nobody there treated me differently because of the implant. A few people asked about it. A few didn't want to talk about it, which was their right. Mostly we just signed and drank bad coffee and argued about a TV show.
 
 I'd never felt less like I had to prove anything.
 
@@ -2794,7 +2796,7 @@ A hundred people. And a lot of phones, held up, little red dots glowing on their
 
 The last time a room had looked at me like this, I'd been reading my own humiliation out loud. I couldn't hear them laughing. I'd found out with my eyes.
 
-This time I could hear everything.
+This time, some of it reached me as sound.
 
 I just didn't know yet what they'd do.
 
@@ -3102,9 +3104,9 @@ Guessing. Filling in gaps. Watching a mouth make a shape and trying to work out 
 
 *I love you* and *I'll call you* look almost the same from across a room. So do *I'm leaving* and *I'm leaning.* So do *we're fine* and *we're done.*
 
-For nineteen years, every important sentence anyone ever said to me came with a question mark I had to fill in myself. And I usually filled it in with whatever hurt the least. Or whatever kept me in the room.
+For nineteen years, whenever someone spoke to me instead of signing, every important sentence came with a question mark I had to fill in myself. And I usually filled it in with whatever hurt the least. Or whatever kept me in the room.
 
-I never once got to be sure.
+With spoken words, I never once got to be sure.
 
 Now I stood in a little studio kitchen with the faucet dripping, and a man had just said four words to me. I'd heard every one. I'd seen every one. There was no gap to fill.
 
@@ -3302,7 +3304,7 @@ This quiet was different.
 
 Nobody had taken anything from me to make it. Nobody had decided for me.
 
-I could hear everything now. Every word anyone said to me, and every word they said about me when they thought I couldn't.
+I could hear things now I'd never expected to hear. Not every word. Never every word. But more than enough.
 
 And tonight, I chose to hear nothing at all.
 

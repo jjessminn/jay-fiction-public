@@ -315,6 +315,59 @@ button, .btn, .chip, .chapter-link, .nav-link {
 }
 .site-footer p { margin: 0.2rem 0; }
 
+.rating-badge, .rating-line {
+  font-weight: 700;
+}
+.rating-line {
+  margin: 0.35rem 0;
+  font-size: 1.1rem;
+}
+.content-notes {
+  color: var(--muted);
+}
+
+html.age-pending body > *:not(.age-gate):not(.age-leave) {
+  visibility: hidden;
+}
+.age-gate, .age-leave {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+  background: var(--bg);
+}
+.age-card {
+  width: min(28rem, 100%);
+  background: var(--bg-elev);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 1.4rem 1.2rem 1.3rem;
+  box-shadow: var(--shadow);
+}
+.age-kicker {
+  margin: 0 0 0.4rem;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+}
+.age-card h1 {
+  margin: 0 0 0.7rem;
+  font-size: 1.55rem;
+  line-height: 1.25;
+}
+.age-card p { margin: 0 0 1rem; }
+.age-actions {
+  display: grid;
+  gap: 0.65rem;
+}
+.age-actions .btn {
+  width: 100%;
+  min-height: 52px;
+  font-size: 1.05rem;
+}
+
 .empty {
   padding: 1.5rem 0 2.5rem;
   color: var(--muted);

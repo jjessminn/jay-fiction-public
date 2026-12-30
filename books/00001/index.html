@@ -16,11 +16,33 @@
         if (font >= 0 && font < steps.length) {
           document.documentElement.style.setProperty("--read-size", steps[font] + "rem");
         }
-      } catch (e) {}
+        if (localStorage.getItem("jay-age-ok") !== "yes") {
+          document.documentElement.classList.add("age-pending");
+        }
+      } catch (e) {
+        document.documentElement.classList.add("age-pending");
+      }
     })();
   </script>
 </head>
 <body class="">
+  <div class="age-gate" data-age-gate hidden>
+    <div class="age-card">
+      <p class="age-kicker">J.A.Y.</p>
+      <h1>A quick note before you read</h1>
+      <p>This site has mature stories meant for adult readers. Some stories carry higher ratings.</p>
+      <div class="age-actions">
+        <button class="btn btn-primary" type="button" data-age-yes>I'm 18 or older</button>
+        <button class="btn" type="button" data-age-leave>Leave</button>
+      </div>
+    </div>
+  </div>
+  <div class="age-leave" data-age-leave-screen hidden>
+    <div class="age-card">
+      <h1>Come back when you're ready</h1>
+      <p>This library is for adult readers. You can close this tab.</p>
+    </div>
+  </div>
   <header class="site-header">
     <div class="wrap header-row">
       <a class="brand" href="../../index.html">
@@ -41,7 +63,9 @@
       <div class="story-copy">
         <h1>Not His Wife Anymore</h1>
         <p>by J.A.Y.</p>
-        <div class="meta"><span class="badge">16+</span><span class="badge">Romance</span><span class="badge">Drama</span><span class="badge">London</span><span class="badge">Strong Heroine</span><span class="badge">Second Chance</span><span class="badge">Mistaken Identity</span></div>
+        <p class="rating-line">Rating: 16+</p>
+        <div class="meta"><span class="badge">Romance</span><span class="badge">Drama</span><span class="badge">London</span><span class="badge">Strong Heroine</span><span class="badge">Second Chance</span><span class="badge">Mistaken Identity</span></div>
+        <p class="content-notes">Content notes: infidelity, emotional neglect, illness</p>
         <p>Imogen Fairfax married Jon Mercer because of a memory: a boy under a banquet table who drew her a house on a napkin when she was eight. Two years later, his girlfriend&#x27;s out-of-office tells half of London where her husband really is.</p>
         <p><a class="btn btn-primary" href="01/index.html">Start reading</a></p>
       </div>
@@ -55,6 +79,7 @@
   <footer class="site-footer">
     <div class="wrap">
       <p>J.A.Y.</p>
+      <p>Some stories carry higher ratings and mature themes.</p>
       <p>All rights reserved.</p>
     </div>
   </footer>

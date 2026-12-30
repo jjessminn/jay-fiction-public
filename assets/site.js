@@ -1,7 +1,47 @@
 (function () {
   const THEME_KEY = "jay-theme";
   const FONT_KEY = "jay-font";
+  const AGE_KEY = "jay-age-ok";
   const FONT_STEPS = [1, 1.15, 1.3, 1.5, 1.75];
+
+  function ageAllowed() {
+    try {
+      return localStorage.getItem(AGE_KEY) === "yes";
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function showAgeGate() {
+    const gate = document.querySelector("[data-age-gate]");
+    const leaveScreen = document.querySelector("[data-age-leave-screen]");
+    if (!gate) return;
+    if (ageAllowed()) {
+      document.documentElement.classList.remove("age-pending");
+      gate.hidden = true;
+      if (leaveScreen) leaveScreen.hidden = true;
+      return;
+    }
+    document.documentElement.classList.add("age-pending");
+    gate.hidden = false;
+    const yes = gate.querySelector("[data-age-yes]");
+    const leave = gate.querySelector("[data-age-leave]");
+    if (yes) {
+      yes.addEventListener("click", function () {
+        try { localStorage.setItem(AGE_KEY, "yes"); } catch (e) {}
+        document.documentElement.classList.remove("age-pending");
+        gate.hidden = true;
+      });
+    }
+    if (leave) {
+      leave.addEventListener("click", function () {
+        gate.hidden = true;
+        if (leaveScreen) leaveScreen.hidden = false;
+      });
+    }
+  }
+
+  showAgeGate();
 
   function currentTheme() {
     return localStorage.getItem(THEME_KEY) || "light";

@@ -165,11 +165,33 @@ def page_shell(title: str, body: str, depth: int, reader: bool = False) -> str:
         if (font >= 0 && font < steps.length) {{
           document.documentElement.style.setProperty("--read-size", steps[font] + "rem");
         }}
-      }} catch (e) {{}}
+        if (localStorage.getItem("jay-age-ok") !== "yes") {{
+          document.documentElement.classList.add("age-pending");
+        }}
+      }} catch (e) {{
+        document.documentElement.classList.add("age-pending");
+      }}
     }})();
   </script>
 </head>
 <body class="{body_class}">
+  <div class="age-gate" data-age-gate hidden>
+    <div class="age-card">
+      <p class="age-kicker">J.A.Y.</p>
+      <h1>A quick note before you read</h1>
+      <p>This site has mature stories meant for adult readers. Some stories carry higher ratings.</p>
+      <div class="age-actions">
+        <button class="btn btn-primary" type="button" data-age-yes>I'm 18 or older</button>
+        <button class="btn" type="button" data-age-leave>Leave</button>
+      </div>
+    </div>
+  </div>
+  <div class="age-leave" data-age-leave-screen hidden>
+    <div class="age-card">
+      <h1>Come back when you're ready</h1>
+      <p>This library is for adult readers. You can close this tab.</p>
+    </div>
+  </div>
   <header class="{'reader-toolbar' if reader else 'site-header'}">
     <div class="wrap header-row">
       <a class="brand" href="{prefix}index.html">
@@ -186,6 +208,7 @@ def page_shell(title: str, body: str, depth: int, reader: bool = False) -> str:
   <footer class="site-footer">
     <div class="wrap">
       <p>J.A.Y.</p>
+      <p>Some stories carry higher ratings and mature themes.</p>
       <p>All rights reserved.</p>
     </div>
   </footer>
@@ -222,7 +245,10 @@ def build() -> None:
     chips = []
     chips.append('<div class="filter-block"><h2>Genre</h2><div class="chip-row">')
     chips.append('<button class="chip" type="button" data-filter="genre" data-value="All" aria-pressed="true">All</button>')
+    blocked = {"lgbtq+", "lgbtq", "gay", "same-sex", "same sex"}
     for g in genres:
+        if g.strip().lower() in blocked:
+            raise SystemExit(f"Blocked genre on the site: {g}")
         chips.append(f'<button class="chip" type="button" data-filter="genre" data-value="{html.escape(g)}" aria-pressed="false">{html.escape(g)}</button>')
     chips.append("</div></div>")
     chips.append('<div class="filter-block"><h2>Rating</h2><div class="chip-row">')
@@ -233,6 +259,8 @@ def build() -> None:
     chips.append('<details class="filter-block tag-block"><summary>Choose a tag</summary><div class="chip-row">')
     chips.append('<button class="chip" type="button" data-filter="tag" data-value="All" aria-pressed="true">All</button>')
     for t in tags:
+        if t.strip().lower() in blocked or "same-sex" in t.lower() or "lgbtq" in t.lower():
+            raise SystemExit(f"Blocked tag on the site: {t}")
         chips.append(f'<button class="chip" type="button" data-filter="tag" data-value="{html.escape(t)}" aria-pressed="false">{html.escape(t)}</button>')
     chips.append("</div></details>")
 
@@ -243,7 +271,7 @@ def build() -> None:
               <img src="{s["thumb"]}" alt="Cover of {html.escape(s["title"])}" width="480" height="853">
               <div class="card-body">
                 <h2>{html.escape(s["title"])}</h2>
-                <div class="meta"><span class="badge">{html.escape(s["rating"])}</span><span>{html.escape(", ".join(s["genres"]))}</span></div>
+                <div class="meta"><span class="badge rating-badge">Rated {html.escape(s["rating"])}</span><span>{html.escape(", ".join(s["genres"]))}</span></div>
               </div>
             </a>'''
         )
@@ -253,6 +281,7 @@ def build() -> None:
     <section class="hero">
       <h1>Pick a story</h1>
       <p>Tap a cover to open the chapter list. Use the buttons below to find a story by genre, rating, or tag.</p>
+      <p>Some stories carry higher ratings and mature themes. Check the rating on each cover.</p>
     </section>
     <section class="filters" aria-label="Story filters">
       {''.join(chips)}
@@ -286,6 +315,7 @@ def build() -> None:
                 f'<a class="chapter-link" href="{ch["num"]:02d}/index.html">Chapter {ch["num"]}: {html.escape(ch["title"])}</a>'
             )
         tags = "".join(f'<span class="badge">{html.escape(t)}</span>' for t in s["tags"])
+        notes = ", ".join(s.get("content_notes") or s["tags"])
         story_body = f"""
   <main class="wrap">
     <p><a class="btn" href="../../index.html">Back to all stories</a></p>
@@ -294,7 +324,9 @@ def build() -> None:
       <div class="story-copy">
         <h1>{html.escape(s["title"])}</h1>
         <p>by J.A.Y.</p>
-        <div class="meta"><span class="badge">{html.escape(s["rating"])}</span>{''.join(f'<span class="badge">{html.escape(g)}</span>' for g in s["genres"])}{tags}</div>
+        <p class="rating-line">Rating: {html.escape(s["rating"])}</p>
+        <div class="meta">{''.join(f'<span class="badge">{html.escape(g)}</span>' for g in s["genres"])}{tags}</div>
+        <p class="content-notes">Content notes: {html.escape(notes)}</p>
         <p>{html.escape(s["summary"])}</p>
         <p><a class="btn btn-primary" href="01/index.html">Start reading</a></p>
       </div>
