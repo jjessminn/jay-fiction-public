@@ -806,6 +806,32 @@
         "domestic violence",
         "exploitation"
       ]
+    },
+    {
+      "id": "00038",
+      "title": "Three Rounds Through the Glass",
+      "rating": "18+",
+      "genres": [
+        "Thriller",
+        "Mystery"
+      ],
+      "tags": [
+        "Female Protagonist",
+        "Strong Female Lead",
+        "Slow Burn"
+      ],
+      "summary": "\"Fire in the tank,\" I said, and squeezed.",
+      "content_notes": [
+        "a child injured by gunfire",
+        "amputation",
+        "a police shooting",
+        "the death of a hostage-taker",
+        "online harassment and doxxing",
+        "fraud",
+        "a parent's death (past, off page)",
+        "violent death",
+        "assault"
+      ]
     }
   ]
 }

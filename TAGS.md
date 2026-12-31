@@ -88,5 +88,6 @@ Never use LGBTQ+, BL, GL, Yaoi, Yuri, Shounen-ai, Shoujo-ai, gay, lesbian, or sa
 | 00035 Thirty Days in Red | Romance, Fantasy, Drama | Divorce, Second Chance, Female Protagonist |
 | 00036 It Was Just a Game | Romance, Drama | Revenge, Contract Marriage, Female Protagonist |
 | 00037 Nothing Left to Take | Thriller, Fantasy | Amnesia, Female Protagonist, Strong Female Lead |
+| 00038 Three Rounds Through the Glass | Thriller, Mystery | Female Protagonist, Strong Female Lead, Slow Burn |
 
 On the library, tags used by three or more stories show first. The rest sit behind **Choose a tag**.
