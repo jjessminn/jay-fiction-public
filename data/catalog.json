@@ -691,6 +691,28 @@
         "drought",
         "a parent's death (past)"
       ]
+    },
+    {
+      "id": "00033",
+      "title": "Medical History Disregarded",
+      "rating": "16+",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "tags": [
+        "Contract Marriage",
+        "Female Protagonist",
+        "Strong Female Lead"
+      ],
+      "summary": "The cramp arrived at 9:14, halfway round Mr Gilchrist’s lower left molars.",
+      "content_notes": [
+        "chronic pain and endometriosis",
+        "medical disbelief",
+        "surgery",
+        "a custody dispute involving a bereaved child",
+        "bereavement (a car crash, off page)"
+      ]
     }
   ]
 }
