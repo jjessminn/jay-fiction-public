@@ -85,5 +85,6 @@ Never use LGBTQ+, BL, GL, Yaoi, Yuri, Shounen-ai, Shoujo-ai, gay, lesbian, or sa
 | 00032 The Vintage He Signed | Drama, Romance | Adultery, Female Protagonist, Second Chance |
 | 00033 Medical History Disregarded | Drama, Romance | Contract Marriage, Female Protagonist, Strong Female Lead |
 | 00034 The Version You Heard | Romance, Drama | Second Chance, Female Protagonist, Strong Female Lead |
+| 00035 Thirty Days in Red | Romance, Fantasy, Drama | Divorce, Second Chance, Female Protagonist |
 
 On the library, tags used by three or more stories show first. The rest sit behind **Choose a tag**.

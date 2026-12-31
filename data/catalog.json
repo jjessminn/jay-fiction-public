@@ -736,6 +736,28 @@
         "defamation",
         "a police investigation"
       ]
+    },
+    {
+      "id": "00035",
+      "title": "Thirty Days in Red",
+      "rating": "18+",
+      "genres": [
+        "Romance",
+        "Fantasy",
+        "Drama"
+      ],
+      "tags": [
+        "Divorce",
+        "Second Chance",
+        "Female Protagonist"
+      ],
+      "summary": "At ten past two in the morning, a junior translator in Chengdu had decided that the word for \"again\" and the word for \"at\" were the same word.",
+      "content_notes": [
+        "divorce",
+        "online harassment and false accusation",
+        "a false police report",
+        "a child's death by drowning (past, off page)"
+      ]
     }
   ]
 }
