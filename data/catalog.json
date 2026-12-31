@@ -669,6 +669,28 @@
         "child abuse",
         "exploitation"
       ]
+    },
+    {
+      "id": "00032",
+      "title": "The Vintage He Signed",
+      "rating": "18+",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "tags": [
+        "Adultery",
+        "Female Protagonist",
+        "Second Chance"
+      ],
+      "summary": "The dress was the green one, because it was the only one.",
+      "content_notes": [
+        "infidelity",
+        "divorce",
+        "forgery and fraud",
+        "drought",
+        "a parent's death (past)"
+      ]
     }
   ]
 }
