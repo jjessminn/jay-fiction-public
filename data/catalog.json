@@ -855,6 +855,27 @@
         "debt",
         "job loss"
       ]
+    },
+    {
+      "id": "00040",
+      "title": "Bill of Quantities",
+      "rating": "18+",
+      "genres": [
+        "Romance"
+      ],
+      "tags": [
+        "Second Chance",
+        "Female Protagonist",
+        "Strong Female Lead"
+      ],
+      "summary": "\"Is it a gift?\" the associate asked. \"I can do the ribbon in cream or in black.\"",
+      "content_notes": [
+        "lies and betrayal",
+        "online harassment and doxxing",
+        "a false criminal complaint",
+        "job suspension",
+        "a flash flood"
+      ]
     }
   ]
 }
