@@ -780,6 +780,32 @@
         "debt",
         "a parent's stroke (off page)"
       ]
+    },
+    {
+      "id": "00037",
+      "title": "Nothing Left to Take",
+      "rating": "18+",
+      "genres": [
+        "Thriller",
+        "Fantasy"
+      ],
+      "tags": [
+        "Amnesia",
+        "Female Protagonist",
+        "Strong Female Lead"
+      ],
+      "summary": "The harbor chart had been folded wrong for ninety years, and it showed.",
+      "content_notes": [
+        "medical coercion",
+        "memory loss",
+        "confinement",
+        "spoiled food",
+        "injury",
+        "forged consent",
+        "a friend's death in a car crash (past, off page)",
+        "domestic violence",
+        "exploitation"
+      ]
     }
   ]
 }
