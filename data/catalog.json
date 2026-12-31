@@ -647,6 +647,28 @@
         "a prison death (past, off page)",
         "exploitation"
       ]
+    },
+    {
+      "id": "00031",
+      "title": "The Allowance",
+      "rating": "16+",
+      "genres": [
+        "Drama"
+      ],
+      "tags": [
+        "Female Protagonist",
+        "Strong Female Lead"
+      ],
+      "summary": "The guard at the Ridgemere gate wanted a code, and Mamaw didn't have one.",
+      "content_notes": [
+        "food insecurity",
+        "parental neglect",
+        "gambling debt",
+        "threats",
+        "grief",
+        "child abuse",
+        "exploitation"
+      ]
     }
   ]
 }

@@ -81,5 +81,6 @@ Never use LGBTQ+, BL, GL, Yaoi, Yuri, Shounen-ai, Shoujo-ai, gay, lesbian, or sa
 | 00028 She Won't Come Back | Thriller, Fantasy | Female Protagonist, Divorce |
 | 00029 Closest Unit | Drama, Thriller | Female Protagonist |
 | 00030 Everyone Thought I'd Run | Thriller, Mystery, Romance | Female Protagonist |
+| 00031 The Allowance | Drama | Female Protagonist, Strong Female Lead |
 
 On the library, tags used by three or more stories show first. The rest sit behind **Choose a tag**.
