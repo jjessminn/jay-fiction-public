@@ -355,6 +355,7 @@ def build() -> None:
             )
         tags = "".join(f'<span class="badge">{html.escape(t)}</span>' for t in s["tags"])
         notes = s.get("content_notes") or []
+        story_note = (f'<p class="story-note"><strong>Story note:</strong> {html.escape(s["story_note"])}</p>' if s.get("story_note") else "")
         story_body = f"""
   <main class="wrap">
     <p><a class="btn" href="../../index.html">Back to all stories</a></p>
@@ -368,7 +369,7 @@ def build() -> None:
       </div>
     </section>
     {warning_box(s["rating"], notes)}
-    <p class="story-summary">{html.escape(s["summary"])}</p>
+    <p class="story-summary">{html.escape(s["summary"])}</p>{story_note}
     <p><a class="btn btn-primary" href="01/index.html">Start reading</a></p>
     <h2>Chapters</h2>
     <nav class="chapter-list" aria-label="Chapters">
